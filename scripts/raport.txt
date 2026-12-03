@@ -126,6 +126,8 @@ NIE ZNALEZIONO  ep-124     Pod cielakiem (El Mundo), Gdańsk
     inne miasto: El Mundo Restauracja, Krępicka 42A, 54-018 Wrocław [ChIJj5dyGbKVD0cRUC2n8lA4iPE]
     inne miasto: El Mundo Restauracja, Krępicka 42A, 54-018 Wrocław [ChIJ-cBFeq_rD0cRBeqOWGU_R80]
 NIE ZNALEZIONO  ep-126     Francja Elegancja (Szachownica), Poznań
+  odrzucone kandydatury dla ep-126:
+    stara nazwa, niepewne: SZACHOWNICA, Aleje Jana Pawła II 16, 64-100 Leszno [ChIJR4L4QkeYBUcRMivDz6HSHWQ]
 NIE ZNALEZIONO  ep-127     Zakątek emu (Rancho Pod Strusiem), Bielsko-Biała
 NIE ZNALEZIONO  ep-128     Pyza Śląska (Karczma Śląska), Dąbrowa Górnicza
 NIE ZNALEZIONO  ep-129     Cechowa (Cechowa), Złotów
