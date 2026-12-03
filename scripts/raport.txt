@@ -1,0 +1,398 @@
+Restauracje, ktorych Google nie znalazl (zwykle zamkniete albo dziwna nazwa).
+Jesli jakas na pewno dziala, dopisz ja do overrides.csv z wlasnym zapytaniem.
+
+NIE ZNALEZIONO  ep-1       Dziki Młyn (Dziki Młyn), Warszawa
+NIE ZNALEZIONO  ep-3       Franz Josef (Franz Josef), Katowice
+NIE ZNALEZIONO  ep-4       Impuls (Impuls), Łódź
+  odrzucone kandydatury dla ep-4:
+    nie gastronomia: Impuls Time, Wojciecha Głowackiego 10/12, 91-734 Łódź [ChIJt2YUyaXLG0cR4VhSUw6d4AI]
+    nie gastronomia: IMPULS-LEASING Łódź, Sterlinga 27/29 lok. 709, 90-212 Łódź [ChIJ9yj0nb3LG0cRBvxDcH94Go0]
+    nie gastronomia: Impuls Style, Lutomierska 83/101, 90-046 Łódź [ChIJAQA0Qr_KG0cRpwvKcF4wsNM]
+    inne miasto: Restauracja Impuls, Łacnowa 13, 63-760 Zduny [ChIJvdSrFThEBUcRjnqehvhX1Po]
+    nie gastronomia: Job Impulse Polska Oddział Łódź, Stefana Żeromskiego 94B, 90-550 Łódź [ChIJPQdZGLw1GkcRzYjhiiTKgbs]
+NIE ZNALEZIONO  ep-5       Tawerna Kapetanis (Artemis), Poznań
+NIE ZNALEZIONO  ep-6       Pod Arsenałem (Pod Arsenałem), Toruń
+  odrzucone kandydatury dla ep-6:
+    nie gastronomia: Centrum Biznesowe "NOWY ARSENAŁ", Dominikańska 9, 87-100 Toruń [ChIJX2yCauI0A0cRjAYMfk7P0fA]
+NIE ZNALEZIONO  ep-8       Alpejska Dolina (Grande Azzurro), Warszawa
+NIE ZNALEZIONO  ep-9       Pod Żaglami (Pod Żaglami), Olsztyn
+NIE ZNALEZIONO  ep-11      Cinamon Cafe (Cinamon Cafe), Racibórz
+NIE ZNALEZIONO  ep-13      Phi-To (Wook and Roll), Warszawa
+NIE ZNALEZIONO  ep-14      Zamkowa (Zamkowa), Toruń
+  odrzucone kandydatury dla ep-14:
+    nie gastronomia: Wola Zamkowa, Wola Zamkowa, 87-100 Toruń [ChIJFUfnI-A0A0cRzTC_K3u6fpM]
+NIE ZNALEZIONO  ep-16      Broniszówka (Broniszówka), Bronisze
+  odrzucone kandydatury dla ep-16:
+    inne miasto: Dworek Broniszówka, Kopalniana 26, 43-220 Międzyrzecze [ChIJn5JmSrS-FkcRTz62CvZz9Ps]
+NIE ZNALEZIONO  ep-18      Paroles Paroles (Paroles Paroles), Kraków
+NIE ZNALEZIONO  ep-19      Horolna (Horolna), Przybędza
+NIE ZNALEZIONO  ep-25      Peper's (Peper's), Białystok
+NIE ZNALEZIONO  ep-26      Kuchnia i Wino (Kuchnia i Wino), Pszczyna
+NIE ZNALEZIONO  ep-28      Indian Ocean (Indian Ocean), Poznań
+NIE ZNALEZIONO  ep-30      U Samuela (Valencia), Warszawa
+NIE ZNALEZIONO  ep-31      Edelweiss (U Jędzy), Kraków
+  odrzucone kandydatury dla ep-31:
+    nie gastronomia: Edelweiss - Agencja reklamowa, producent POS, agencja kreatywna, Kosiarzy 4, 30-731 Kraków [ChIJAbhJDXxEFkcRrrXiz16aJ4M]
+NIE ZNALEZIONO  ep-32      Barcelonka (Barcelonka), Przemyśl
+  odrzucone kandydatury dla ep-32:
+    inne miasto: Przedszkole nr 349 "Barcelonka", Barcelońska 8, 02-762 Warszawa [ChIJwxQpsq8yGUcRMJXWEOBejs0]
+NIE ZNALEZIONO  ep-33      Pod Różą (Barbarossa), Siedlce
+NIE ZNALEZIONO  ep-34      Zielone Drzewo (Darjan-Brydż), Bystrzyca Kłodzka
+NIE ZNALEZIONO  ep-35      Ale Bajka (Open Air), Magdalenka
+NIE ZNALEZIONO  ep-36      Steak House Rodeo (Steak House Rodeo), Kwidzyn
+NIE ZNALEZIONO  ep-39      Don Kichot (Ania z Zielonego Wzgórza), Tarnowskie Góry
+  odrzucone kandydatury dla ep-39:
+    inne miasto: Klub Don Kichot, Aleja Najświętszej Maryi Panny 64, 42-200 Częstochowa [ChIJrUPrBti1EEcRahT27UQLc40]
+NIE ZNALEZIONO  ep-40      Karczma Przy Dworze (Karczma Przy Dworze), Jasionka
+NIE ZNALEZIONO  ep-41      Braterska (Braterska), Tarnów
+  odrzucone kandydatury dla ep-41:
+    inne miasto: Restauracja Braterska Robert Mościcki, Ostrołęcka 3 d, 06-231 Młynarze [ChIJUVDBsmFnHkcR36FH_gMd4II]
+NIE ZNALEZIONO  ep-43      Stara Kuźnia (Stara Kuźnia), Magnuszew
+NIE ZNALEZIONO  ep-49      Kapitan Kuk (Kapitan Nemo), Skarbimierz-Osiedle
+NIE ZNALEZIONO  ep-52      Syrenka Ustecka (Syrenka), Ustka
+  odrzucone kandydatury dla ep-52:
+    nie gastronomia: Syrenka Ustecka, 76-274 Ustka [ChIJlQSaepo-_kYRb7lYuwV-UT0]
+NIE ZNALEZIONO  ep-53      Pyszny Browar (Enigma), Radom
+  odrzucone kandydatury dla ep-53:
+    stara nazwa, niepewne: "Enigma" S.C. Agencja Ochrony, Warszawska 17, 26-600 Radom [ChIJd2BkcNVYGEcRwEvuIVEeuCM]
+NIE ZNALEZIONO  ep-54      Greek Zorbas (Greek Zorbas), Augustów
+NIE ZNALEZIONO  ep-55      Laboratorium Pizza (Campo di Fiori), Nowy Sącz
+NIE ZNALEZIONO  ep-56      Samui (Samui), Kraków
+  odrzucone kandydatury dla ep-56:
+    nie gastronomia: Samui SPA Kraków, plac Szczepański 3, 31-011 Kraków [ChIJbea_ZiRbFkcRpgn5fvljoVQ]
+NIE ZNALEZIONO  ep-66      Łabędź (Łabędź), Pyskowice
+  odrzucone kandydatury dla ep-66:
+    inne miasto: Łabędź, Staromiejska, 44-109 Gliwice [ChIJLQC_zog7EUcR6-9Se3cVuKM]
+NIE ZNALEZIONO  ep-67      Ąka (Antykwariat), Lublin
+  odrzucone kandydatury dla ep-67:
+    stara nazwa, niepewne: Księgarnia-Antykwariat, Wileńska 21, 20-603 Lublin [ChIJL6NGk9FZIkcRxT6TC1d9EwI]
+    stara nazwa, niepewne: Antykwariat Krakowskie Przedmieście 41, Krakowskie Przedmieście 41, 20-076 Lublin [ChIJgcuYVWZXIkcRq7iR1ZKfxD4]
+    stara nazwa, niepewne: Antykwariat "Archiwum" Emilia Kulczycka, Gabriela Narutowicza 69/4, 20-017 Lublin [ChIJ0aS7z29XIkcRbPq6R51c4O8]
+    stara nazwa, niepewne: PODRĘCZNIKI NOWE I UŻYWANE ANTYKWARIAT pod KASZTANAMI, Królewska 13, 20-109 Lublin [ChIJM2noT2pXIkcRvq842x5yrNc]
+    stara nazwa, niepewne: Lubelski Antykwariat Naukowo-Kulturowy, Wileńska 21, 20-603 Lublin [ChIJ5XQwh7VZIkcRDZ4OTRWuBLE]
+NIE ZNALEZIONO  ep-71      Zajazd pod Jodłową Górą (Zajazd pod Jodłową Górą), Tymbark
+  odrzucone kandydatury dla ep-71:
+    inne miasto: Jodłowa Góra, Jodłowa Góra, Cieniawa [ChIJaTwAz7ToPUcRRuYy9VQK-FE]
+NIE ZNALEZIONO  ep-72      Willa pod złotym ziemniakiem (Matalmara), Goczałkowice-Zdrój
+NIE ZNALEZIONO  ep-78      Rybka (Rybka), Gdańsk
+NIE ZNALEZIONO  ep-82      American Home (VooDoo), Kielce
+  odrzucone kandydatury dla ep-82:
+    stara nazwa, niepewne: VooDoo Club, Al. Prymasa Tysiąclecia 48A, 01-242 Warszawa [ChIJJbYvtTIzGUcRJjvLC8TvFB0]
+NIE ZNALEZIONO  ep-83      Carska (Carska), Legionowo
+NIE ZNALEZIONO  ep-85      U sióstr (Majaga), Dębica
+  odrzucone kandydatury dla ep-85:
+    nie gastronomia: Siostry Służebniczki. Dom zakonny, Krakowska 15, 39-200 Dębica [ChIJAZbu0SUKPUcRftnJ7MO8ZNo]
+    nie gastronomia: Zgromadzenie Sióstr Służebniczek BDNP, Bojanowskiego 8/10, 39-200 Dębica [ChIJGeXq0ikKPUcR6hhOQ9gigmw]
+    inne miasto: Restauracja ukraińska U Sióstr, Złota 63A, 00-819 Warszawa [ChIJCbZG443MHkcR8P0TFmeFxR0]
+NIE ZNALEZIONO  ep-88      Szprota (Viki Lektiko), Elbląg
+NIE ZNALEZIONO  ep-89      Bazylia & Oregano (Bazylia & Oregano), Poznań
+NIE ZNALEZIONO  ep-93      Kurnik (U Wikinga), Słupsk
+  odrzucone kandydatury dla ep-93:
+    stara nazwa, niepewne: U Wikinga domki letniskowe w Mielnie, Klonowa 5, 76-032 Mielno [ChIJuVbYDv0vAEcRd2y_fZNtWWw]
+NIE ZNALEZIONO  ep-96      Spichlerz (Euforia), Ciągowice
+  odrzucone kandydatury dla ep-96:
+    inne miasto: Restauracja Nowy Spichlerz, Krakowska 68/k, 32-085 Tomaszowice [ChIJW4rOUSpYFkcRhLpzBDP2JCs]
+    inne miasto: Restauracja Spichlerz, Balicka 253B, 30-198 Kraków [ChIJkapmkCpZFkcRcBVzNd9l_hI]
+    inne miasto: Restauracja Spichlerz, Kazimierza Wielkiego 2, 42-256 Olsztyn [ChIJlzJjO3ZKF0cRDNiQoUBXR4E]
+    inne miasto: Spichlerz Gliwice, Wiejska 16B, 44-121 Gliwice [ChIJdzghoVw7EUcRcEnCQdn87pM]
+    inne miasto: Spichlerz Pyszności, Sulińskiego 13D, 43-608 Jaworzno [ChIJ3Uyq-4fDFkcRIs7AtRbqex0]
+NIE ZNALEZIONO  ep-100     Beka (Paradis), Puck
+  odrzucone kandydatury dla ep-100:
+    inne miasto: Beka, Beka [ChIJlTKIeSSv_UYRcHwBHh4yknY]
+NIE ZNALEZIONO  ep-101     Modra Pyza (Feniks), Kobiór
+  odrzucone kandydatury dla ep-101:
+    stara nazwa, niepewne: Feniks organizacja imprez okolicznościowych, Krauzego 1, 41-603 Świętochłowice [ChIJb79z123NFkcRKsQ2xVS42XM]
+    inne miasto: Feniks, Rydułtowska 27, 44-310 Radlin [ChIJg0e_KvNPEUcRMsO7wb541ZE]
+NIE ZNALEZIONO  ep-103     Dom Bawarski (Chata Paprocańska), Tychy
+  odrzucone kandydatury dla ep-103:
+    stara nazwa, niepewne: Stajnia Chata Paprocańska, Stara, 43-210 Piła [ChIJDYZcIPq3FkcRSKfgqAKsa5s]
+NIE ZNALEZIONO  ep-107     Pad Thai (Thai Spa & Restaurant), Poznań
+  odrzucone kandydatury dla ep-107:
+    stara nazwa, niepewne: Thai World Spa Poznań (Górczyn), Zgoda 30E, 60-122 Poznań [ChIJP7oACw9FBEcRjxziYDVrqCU]
+    stara nazwa, niepewne: Thai World Spa (Jeżyce), Prusa 20, 60-820 Poznań [ChIJ2do7FupFBEcR2i-V_HKwLeg]
+NIE ZNALEZIONO  ep-108     Ciao Ciao! (Black Jack), Słupsk
+NIE ZNALEZIONO  ep-110     Zośka (Zośka), Zakopane
+NIE ZNALEZIONO  ep-113     Bochenek (La Costa), Herby
+  odrzucone kandydatury dla ep-113:
+    inne miasto: Pizzeria La Costa, Główna 63, 42-287 Psary [ChIJpV3fVh7SEEcR_U6rXbcVQ74]
+NIE ZNALEZIONO  ep-117     Mee...lina Bar (La Torre), Miłakowo
+  odrzucone kandydatury dla ep-117:
+    inne miasto: Pizzeria La-Torre Tarchomin, wejście z boku budynku za sklepem Żabka, Światowida 61A/I piętro, 03-144 Warszawa [ChIJR3cMDszJHkcRLOIPuY9ZC6Y]
+NIE ZNALEZIONO  ep-119     Gościniec Myśliwski (Gościniec Myśliwski), Gdańsk
+NIE ZNALEZIONO  ep-121     Mio Angel (Milennium), Tczew
+NIE ZNALEZIONO  ep-122     Przystanek Łosoś (Jurand), Egiertowo
+NIE ZNALEZIONO  ep-124     Pod cielakiem (El Mundo), Gdańsk
+  odrzucone kandydatury dla ep-124:
+    inne miasto: El Mundo Restauracja, Krępicka 42A, 54-018 Wrocław [ChIJj5dyGbKVD0cRUC2n8lA4iPE]
+    inne miasto: El Mundo Restauracja, Krępicka 42A, 54-018 Wrocław [ChIJ-cBFeq_rD0cRBeqOWGU_R80]
+NIE ZNALEZIONO  ep-126     Francja Elegancja (Szachownica), Poznań
+NIE ZNALEZIONO  ep-127     Zakątek emu (Rancho Pod Strusiem), Bielsko-Biała
+NIE ZNALEZIONO  ep-128     Pyza Śląska (Karczma Śląska), Dąbrowa Górnicza
+NIE ZNALEZIONO  ep-129     Cechowa (Cechowa), Złotów
+  odrzucone kandydatury dla ep-129:
+    nie gastronomia: Cechowa, Cechowa, 77-400 Złotów [ChIJ0WS56QzFA0cR7O2VwzVZl3o]
+NIE ZNALEZIONO  ep-130     Pierożkarnia (China Food), Grajewo
+  odrzucone kandydatury dla ep-130:
+    inne miasto: Pierożkarnia, Nadjeziorna 1A, 19-300 Ełk [ChIJOW7V3Xq54UYRjReT0ec4rkg]
+NIE ZNALEZIONO  ep-132     Casa de Locos (La Cubanita), Sandomierz
+  odrzucone kandydatury dla ep-132:
+    inne miasto: Casa de Locos, aleja Józefa Lompy, 48-300 Nysa [ChIJyUbnkrjFEUcRoHHl3r_L9fw]
+NIE ZNALEZIONO  ep-133     Lemon Capri (West End), Piła
+NIE ZNALEZIONO  ep-135     U'Bares (U'Bares), Rzeszów
+NIE ZNALEZIONO  ep-136     Manufaktura (Stary Browar), Świdnica
+  odrzucone kandydatury dla ep-136:
+    nie gastronomia: Siłownia Świdnica | Manufaktura siły, Okrężna 10, 58-100 Świdnica [ChIJr7_cwCJNDkcRduNWresrZCU]
+    nie gastronomia: M.Kuc - manufaktura rękawiczek skórzanych, Bystrzycka 19A, 58-100 Świdnica [ChIJ6VfIYixNDkcR3wCL_W4NK8s]
+    nie gastronomia: Manufaktura Piękna Izabela Zbożeń, Centrum Medyczne Anadent, Bolesława Chrobrego 5/01, 58-100 Świdnica [ChIJF-25vJ1NDkcRPCwA1PqPNhk]
+    nie gastronomia: Manufaktura Wnętrz, Wałbrzyska 21/8, 58-100 Świdnica [ChIJmZU5SENUDkcRcBbtfdoG_Qc]
+NIE ZNALEZIONO  ep-140     Urlop (Polski Smak), Katowice
+NIE ZNALEZIONO  ep-142     Hej Sokoły (Filmowa), Kamieniec Wrocławski
+  odrzucone kandydatury dla ep-142:
+    inne miasto: Restauracja Filmowa, Dwa Światy 1, 55-040 Bielany Wrocławskie [ChIJBXSZSFzDD0cRZ5oRPDuHXH8]
+    inne miasto: Kawiarnia Filmowa, Jedności Narodowej 85, 50-262 Wrocław [ChIJMYmgUN3pD0cRhpHA0blaC_0]
+NIE ZNALEZIONO  ep-143     Duchówka (Figaro), Elbląg
+NIE ZNALEZIONO  ep-144     Zielarnia (Zielarnia), Olsztynek
+NIE ZNALEZIONO  ep-145     Czardasz (Czardasz), Gdańsk
+  odrzucone kandydatury dla ep-145:
+    inne miasto: Czardasz, Czerniejewska 4, 62-302 Września [ChIJLdW3PWDpBEcRQOiH1Aud-IY]
+NIE ZNALEZIONO  ep-146     U Nowej Zelandii (Tbilisi), Warszawa
+  odrzucone kandydatury dla ep-146:
+    nie gastronomia: Ambasada Nowej Zelandii, Al. Ujazdowskie 51, 00-536 Warszawa [ChIJmcHIg_DMHkcR66xQv3IzJms]
+NIE ZNALEZIONO  ep-148     Charlie's Star (Charlie's), Nowy Dwór Mazowiecki
+  odrzucone kandydatury dla ep-148:
+    inne miasto: Charlie’s | Food Truck, aleja Piasta 26, 77-400 Złotów [ChIJ2YdYO_bFA0cRFhCLzDn1LnM]
+NIE ZNALEZIONO  ep-150     La Bambola (Gusto), Piaseczno
+NIE ZNALEZIONO  ep-151     Krochmal (U Dunina), Piotrków Trybunalski
+NIE ZNALEZIONO  ep-152     Sowa Nasza Kasza (Berhida), Sanok
+NIE ZNALEZIONO  ep-154     Chrup Chrup Kartofel (Boczek i Spółka), Jelcz-Laskowice
+NIE ZNALEZIONO  ep-155     Batory (Relax), Bielsko-Biała
+  odrzucone kandydatury dla ep-155:
+    stara nazwa, niepewne: Sklep Medyczny Bielsko-Biała Relax-Med, Partyzantów 61, 43-300 Bielsko-Biała [ChIJHYezO8SfFkcRE6YPzR6Ld6I]
+    stara nazwa, niepewne: Sklep Medyczny Bielsko- Biała Relax - Med Szpital, Beskidzkie Centum Onkologii, wejście od budynku izby przyjęć, Wyzwolenia 18, 43-300 Bielsko-Biała [ChIJ9_uzDPKfFkcRndynZSUKNcA]
+    stara nazwa, niepewne: Zakład ortopedyczny Relax- Med Bielsko- Biała Protezy, Sektor B, Partyzantów 61, 43-300 Bielsko-Biała [ChIJQ-VHy-yfFkcRMljsrmS0f9c]
+    stara nazwa, niepewne: KhaiThai Massage - relax & therapy - masaż tajski i balijski Bielsko-Biała, Wałowa 27, 43-300 Bielsko-Biała [ChIJzd3c6FShFkcRx4bczHB1ZKM]
+    stara nazwa, niepewne: Fizjo&Relax, Jana III Sobieskiego 185, 43-300 Bielsko-Biała [ChIJ2QSX4nWhFkcRpykVONGbjqQ]
+NIE ZNALEZIONO  ep-156     Dzika Świnia (Gospoda), Gubin
+NIE ZNALEZIONO  ep-157     Zajezdnia (Obora), Zielonki
+NIE ZNALEZIONO  ep-163     Uncle Michael Restaurant (U Wiencka), Komorów
+NIE ZNALEZIONO  ep-166     Abażur (Salon kulinarny), Warszawa
+  odrzucone kandydatury dla ep-166:
+    nie gastronomia: Wytwarzanie abażurów, Środkowa 13/m 39, 03-430 Warszawa [ChIJ81U5hkfKHkcRDXkzlC6I5QU]
+NIE ZNALEZIONO  ep-171     Wyszynk z Szynką (Jadłodajnia Bartosz), Kielce
+NIE ZNALEZIONO  ep-172     Papalina (Papalina), Warszawa
+NIE ZNALEZIONO  ep-174     Nie, bo mleczne (Piekielna Kuchnia), Wałbrzych
+NIE ZNALEZIONO  ep-175     Szarlotka z rumieńcem (Szalotka), Łagów
+NIE ZNALEZIONO  ep-176     Montenegro (Montenegro), Łódź
+  odrzucone kandydatury dla ep-176:
+    inne miasto: Montenegro, Świętego Andrzeja Boboli 31, 87-100 Toruń [ChIJo1E9wFg0A0cRzkgMUGvSZNI]
+NIE ZNALEZIONO  ep-178     Słoneczna Miska (Cynamon), Skrzynki
+  odrzucone kandydatury dla ep-178:
+    stara nazwa, niepewne: Pierogarnia Cynamon Obiady domowe na dowóz Najlepsze pierogi w Poznaniu, Sułowska 8, 60-439 Poznań [ChIJbzJRNm1EBEcRpTrb77c8n00]
+    inne miasto: Czerń i Cynamon, Spokojna 25, 64-200 Wolsztyn [ChIJgaDSQgDRBUcR5JdRGMPHqog]
+NIE ZNALEZIONO  ep-179     Blue Moon (Blue Moon), Wałcz
+NIE ZNALEZIONO  ep-180     Prawdziwa Knajpka (Domowy Zaułek), Lwówek
+NIE ZNALEZIONO  ep-183     Gęś na jaśku (Stacja Kościelniki), Kościelniki Górne
+NIE ZNALEZIONO  ep-185     Cała Wstecz (Trzy Smaki), Czeladź
+  odrzucone kandydatury dla ep-185:
+    inne miasto: Restauracja Trzy Smaki, Kazimierza Odnowiciela 23, 62-010 Pobiedziska [ChIJj5AfQ9iKBEcRODAwj3vzou0]
+NIE ZNALEZIONO  ep-189     Francuska Bajadera (Lawendowy Dom), Czeladź
+NIE ZNALEZIONO  ep-190     La Casa Del Polacco (Solare), Biała Podlaska
+  odrzucone kandydatury dla ep-190:
+    stara nazwa, niepewne: Solare Energy, aleja Dębowa 21/3, 53-121 Wrocław [ChIJu18IfOjDD0cRrEtTqzwwyLI]
+NIE ZNALEZIONO  ep-191     Biała Choina (Zajazd w Strażnicy), Ujsoły
+  odrzucone kandydatury dla ep-191:
+    stara nazwa, niepewne: Zajazd w Strażnicy, Księdza Piotrowskiego 28, 34-371 Ujsoły [ChIJZ9Sprei6FkcR73UV7VcnhJA]
+NIE ZNALEZIONO  ep-192     Wałkowane (Szafran), Łódź
+NIE ZNALEZIONO  ep-193     Miedziana (Rodzinna), Lubin
+  odrzucone kandydatury dla ep-193:
+    nie gastronomia: Miedziana, Miedziana, 59-300 Lubin [ChIJtfhjqFNvD0cRv_AYR_VEUa8]
+    stara nazwa, niepewne: Specjalistyczna Poradnia Rodzinna im. św. Joanny Beretta Molla, Orla 32, 59-300 Lubin [ChIJY3lS3HJvD0cRbmEsQ324tWE]
+NIE ZNALEZIONO  ep-196     Karpiówka (U Stefana), Odolanów
+  odrzucone kandydatury dla ep-196:
+    inne miasto: Agroturystyka Karpiówka, Nowy Zamek 3C, 56-300 [ChIJFeMsRDpbBUcR9wJxtBt2Hz0]
+    stara nazwa, niepewne: Hurtownia Dodatków Krawieckich U STEFANA | ustefana.pl, Głogowska 423, 60-004 Poznań [ChIJ_XXWSThFBEcRrXPGVK1PAf8]
+NIE ZNALEZIONO  ep-197     Gęsia Nóżka (Na Skarpie), Radziejów
+  odrzucone kandydatury dla ep-197:
+    stara nazwa, niepewne: Restauracja Na Skarpie Teresa Kawka, Doktora Stanisława Krzysia 5, 88-190 Barcin [ChIJ06yCGaZnA0cRGFSHgoIQadw]
+NIE ZNALEZIONO  ep-201     Piknik w kratkę (Bajkowa), Swarzędz
+  odrzucone kandydatury dla ep-201:
+    stara nazwa, niepewne: Bajkowa, Bajkowa [ChIJEf_o6-ZeBEcRB6BwxttTG6Q]
+NIE ZNALEZIONO  ep-202     Gong Ji (Fang Youn), Ostróda
+NIE ZNALEZIONO  ep-205     Utarte (Stare Mury), Chrzanów
+  odrzucone kandydatury dla ep-205:
+    inne miasto: Stare Mury - restauracja Kraków, Pijarska 21, 31-015 Kraków [ChIJ0dMoPBBbFkcRaNTuv4BD14E]
+NIE ZNALEZIONO  ep-206     Stara Łaźnia (1 2 3), Tarnów
+  odrzucone kandydatury dla ep-206:
+    nie gastronomia: Stara Łaźnia, Stara Łaźnia, 33-100 Tarnów [ChIJhyM-NlWDPUcRu3QXiopoSbw]
+NIE ZNALEZIONO  ep-209     Der Schwarze Schmetterling (Le Papillon Noir), Katowice
+NIE ZNALEZIONO  ep-210     Kartofel Buda (Retka), Łódź
+  odrzucone kandydatury dla ep-210:
+    stara nazwa, niepewne: Retka Park, Maratońska 2, 94-102 Łódź [ChIJNWNuX3I1GkcRzl5oZG7sBrY]
+NIE ZNALEZIONO  ep-211     ser-o!-mania (Vicenti), Lublin
+  odrzucone kandydatury dla ep-211:
+    inne miasto: Pizzeria Vicenti, Szewska 27, 31-009 Kraków [ChIJN4iCRhRbFkcRXQyzdP17ZsM]
+    inne miasto: VICENTI, Kazimierza Wielkiego 45, 30-074 Kraków [ChIJyQ6hOXxbFkcReXZv_w0GJsE]
+    inne miasto: Pizzeria Vicenti, Karmelicka 17, 31-133 Kraków [ChIJufBhQwBbFkcR07amW6OYM94]
+    inne miasto: Pizzeria Vicenti, Czysta 19, 31-121 Kraków [ChIJ5aKHRwBbFkcRguS2uqKteD8]
+NIE ZNALEZIONO  ep-212     Latający Johan (Niebo w gębie i na talerzu), Pabianice
+NIE ZNALEZIONO  ep-214     Sztufada (Kanion), Szklarska Poręba
+  odrzucone kandydatury dla ep-214:
+    stara nazwa, niepewne: Pensjonat Kanion, 1 Maja 18A, 58-580 Szklarska Poręba [ChIJz92pOybbDkcRjbaq9OoL6TE]
+NIE ZNALEZIONO  ep-215     Szynk w Pszowie (Esencja & Smak), Pszów
+NIE ZNALEZIONO  ep-217     Kiełbasa i sznurek (Cudawianki), Kraków
+  odrzucone kandydatury dla ep-217:
+    stara nazwa, niepewne: Cudawianki Alina Martuś, Pijarska 5, 31-015 Kraków [ChIJAQBwow9bFkcRrUyyzJJ0mj0]
+NIE ZNALEZIONO  ep-218     Biała Karczma (Biała Karczma), Michale
+  odrzucone kandydatury dla ep-218:
+    inne miasto: Karczma Biała, Aleja Generała Władysława Sikorskiego 182, 35-304 Rzeszów [ChIJzWOCOBv6PEcRdDPAkA1nPoE]
+NIE ZNALEZIONO  ep-219     Bistro Siekane (Sielsko Anielsko), Sieradz
+  odrzucone kandydatury dla ep-219:
+    stara nazwa, niepewne: Restauracja polska Sielsko Anielsko Stare Miasto Lublin, Rynek 17, 20-111 Lublin [ChIJZW1rbGpXIkcRc-Ljsv1xMC4]
+NIE ZNALEZIONO  ep-221     Zajazd Babski (Marysieńka), Babice
+  odrzucone kandydatury dla ep-221:
+    inne miasto: Karczma Babskie Jadło, Stefanów 2C, 09-500 [ChIJoxV33IZ4HEcRVicr-B7mU8E]
+NIE ZNALEZIONO  ep-222     By the Way (Kwadratowy Talerz), Wrocław
+NIE ZNALEZIONO  ep-223     Po prostu stołówka (Helios), Czerwionka-Leszczyny
+  odrzucone kandydatury dla ep-223:
+    stara nazwa, niepewne: Kino Helios, Katowicka 10, 44-240 Żory [ChIJ8c8GnxqzFkcRl3jiAPF4Jl8]
+    stara nazwa, niepewne: Kino Helios, Tadeusza Kościuszki 229, 40-600 Katowice [ChIJdREMeijPFkcRuMXoY7lLurM]
+NIE ZNALEZIONO  ep-226     Zaczarowany sad (Przy rondzie), Radzionków
+NIE ZNALEZIONO  ep-228     Jeż i jesz (No i Fajnie), Zgierz
+  odrzucone kandydatury dla ep-228:
+    inne miasto: NO i FAJNIE restauracja i cocktail bar, Rynek 33, 67-300 Szprotawa [ChIJS_CmsYCtCEcRifervs0v57U]
+NIE ZNALEZIONO  ep-231     Pracownia dobrych smaków – Rozmaryn (Pracownia dobrych smaków – Rozmaryn), Szczecin
+NIE ZNALEZIONO  ep-234     Alladin's (Alladin's), Wrocław
+NIE ZNALEZIONO  ep-235     Włoszczyzna (Włoszczyzna), Łódź
+  odrzucone kandydatury dla ep-235:
+    nie gastronomia: Warzywniak Włoszczyzna, Stanisława Czernika 10, 92-543 Łódź [ChIJ1Yjl7kDNG0cRaWLki_PhWYc]
+NIE ZNALEZIONO  ep-237     Hot Burger Bistro (James Bomba-Lina), Białystok
+NIE ZNALEZIONO  ep-239     Kalamata (Zorba), Tychy
+  odrzucone kandydatury dla ep-239:
+    inne miasto: Restauracja Grecka Kalamata, Zakopiańska 4, 59-850 Świeradów-Zdrój [ChIJG8Ifup3TDkcRsoDv3i18apY]
+NIE ZNALEZIONO  ep-240     Pieczone Gołąbki (Porto di mare), Trzebinia
+NIE ZNALEZIONO  ep-241     Soczyste Pieczyste (Szafran), Kwidzyn
+NIE ZNALEZIONO  ep-242     Żar Tandoori (Masala Twist), Toruń
+NIE ZNALEZIONO  ep-243     Malinowa spiżarnia (Ordynat), Wielącza
+NIE ZNALEZIONO  ep-251     Kociewskie Jadło (Pierogarnia), Tczew
+NIE ZNALEZIONO  ep-252     Viva Ibiza (Tarchomin), Warszawa
+NIE ZNALEZIONO  ep-255     Cuba Banana (Pod przykryfką), Gdańsk
+NIE ZNALEZIONO  ep-258     Zajazd Gęś Pocztowa (Ludwinka), Ludwina
+NIE ZNALEZIONO  ep-260     BarSzcz (Gościnna Ukrainka), Wejherowo
+NIE ZNALEZIONO  ep-262     Mammy Food (Galancie), Łódź
+NIE ZNALEZIONO  ep-264     Kantyna. Do stołu marsz! (Ukradli talerze), Prudnik
+  odrzucone kandydatury dla ep-264:
+    inne miasto: Kantyna Do Stołu Marsz, Jagiełły 8b, 45-920 Opole [ChIJKTIBJBdREEcR318WCe1av5c]
+NIE ZNALEZIONO  ep-265     W Kapuście (U Mariusza), Płock
+  odrzucone kandydatury dla ep-265:
+    inne miasto: Kawiarnia U Mariusza, Braci Tułodzieckich 4, 09-200 Sierpc [ChIJE_x8lGtfHEcR05GDTQZeoHU]
+NIE ZNALEZIONO  ep-267     Prosto z targu (Kuchnia z piwnicą), Człuchów
+NIE ZNALEZIONO  ep-270     Schadzka Przy Piecu (Szybka szama), Napachanie
+NIE ZNALEZIONO  ep-271     Dzik i Dąb (Pizza Bella), Ustroń
+NIE ZNALEZIONO  ep-272     Przyjemnie podjadaj (Pod Kamienicą), Grudziądz
+  odrzucone kandydatury dla ep-272:
+    stara nazwa, niepewne: Kamienica, Legionów 61, 86-302 Grudziądz [ChIJNXB3MMfPAkcROl_1SPmcbgs]
+NIE ZNALEZIONO  ep-278     Fest Bar (Amore Mio), Chorzów
+  odrzucone kandydatury dla ep-278:
+    inne miasto: Amore Mio Restaurant & Pizza, 1 Maja 15, 43-246 Strumień [ChIJ8RYUsRqvFkcRJQBul8GfgNo]
+    inne miasto: Amore Mio Pizzeria Libiąż, Paderewskiego 6, 32-590 Libiąż [ChIJ1yHOXsbrFkcRa4CrBtwnnuk]
+    inne miasto: Amore Mio Pizzeria Trattoria, Rakoszycka 2C, 55-300 Środa Śląska [ChIJ_adMz4-iD0cR1oZUB0HsYsc]
+NIE ZNALEZIONO  ep-279     Zdolne Łapy (Chicken Flow), Łapy
+  odrzucone kandydatury dla ep-279:
+    inne miasto: Usługi budowlane - Zdolne Łapy Roman Sikorski, Szafirowa 14, 62-302 Września [ChIJqwME63DpBEcRRjX3gowcu88]
+NIE ZNALEZIONO  ep-283     Chimmichuri American House (Diavolo), Częstochowa
+  odrzucone kandydatury dla ep-283:
+    inne miasto: Diavolo, St. Batorego 48, 41-506 Chorzów [ChIJa2LvCrzNFkcRGFRD6JI7-aQ]
+NIE ZNALEZIONO  ep-287     Dzik Dzik Dzik (Wielkopolanka), Barlinek
+NIE ZNALEZIONO  ep-290     Złoty Pikling (Mikołajek), Słupsk
+  odrzucone kandydatury dla ep-290:
+    stara nazwa, niepewne: Mikołajek. Hotel, Szarych Szeregów 1, 76-200 Słupsk [ChIJ2eWeaqQQ_kYR1l_Zmu2iAeg]
+NIE ZNALEZIONO  ep-291     Kolorowe Patelnie (Gorąca Patelnia), Kraków
+  odrzucone kandydatury dla ep-291:
+    inne miasto: Gorąca patelnia, Graniczna 63, 62-020 Swarzędz [ChIJ-0ynGthZBEcRe7peibgBlyQ]
+NIE ZNALEZIONO  ep-292     Ristorante Caponata Siciliana (Na Okrągło), Warszawa
+  odrzucone kandydatury dla ep-292:
+    inne miasto: Na Okrągło, Powstańców Warszawy 17/1a, 11-100 Lidzbark Warmiński [ChIJJ0wnZUf14kYRcnnouvoNSXE]
+    stara nazwa, niepewne: Lodolandia & Kołacz na Okrągło, Marszałkowska 104/122, 00-017 Warszawa [ChIJC84Q3jDNHkcRAFf1iOPyXac]
+    inne miasto: Na Okrągło, plac Wolności 4, 88-300 Mogilno [ChIJOfjXSbWhBEcRtwKFnwztIQs]
+    inne miasto: Na Okrągło Pizzeria, Ogrodowa 23, 14-300 Morąg [ChIJQ3nm_zSZ4kYRWsq5DlYyS2A]
+    stara nazwa, niepewne: Na Okrągło Pierożki Azjatyckie Zielona Góra, Na Okrągło Pierożki Azjatyckie, Drzewna 1, 65-060 Zielona Góra [ChIJa7XZzG0TBkcRFGDvVsQ4zps]
+NIE ZNALEZIONO  ep-296     4 smaki na języku (4 smaki), Libiąż
+  odrzucone kandydatury dla ep-296:
+    inne miasto: 4 SMAKI NA JĘZYKU - FOOD TRUCK, Leśna 2C, 32-500 Chrzanów [ChIJRVRl3pzvFkcRKQJAU6zRUfU]
+NIE ZNALEZIONO  ep-299     Niezłe Kino (Neptun), Gdynia
+  odrzucone kandydatury dla ep-299:
+    stara nazwa, niepewne: Hotel Neptun, Jana z Kolna 8, 81-351 Gdynia [ChIJ5wpobSOn_UYRGEwkXTDOARs]
+NIE ZNALEZIONO  ep-301     Śląskie Niebo (Dama Kier), Lędziny
+NIE ZNALEZIONO  ep-305     Szynk pod Cycokiem (Tasty), Piekary Śląskie
+  odrzucone kandydatury dla ep-305:
+    stara nazwa, niepewne: Tasty King Kebab, Bytomska 70, 41-940 Piekary Śląskie [ChIJ-T2t4F3TFkcRBd0oTA02vlE]
+NIE ZNALEZIONO  ep-312     Pełen Rondel (Orient X-Press), Grodzisk Mazowiecki
+NIE ZNALEZIONO  ep-313     Agata (Agata), Gorzów Wielkopolski
+  odrzucone kandydatury dla ep-313:
+    nie gastronomia: Salon Agata (Agata Meble), Myśliborska 35, 66-400 Gorzów Wielkopolski [ChIJnXEMyxQfB0cR3g5YF--wNGw]
+NIE ZNALEZIONO  ep-315     Dobrze na Okrągło (Okrąglak), Sosnowiec
+  odrzucone kandydatury dla ep-315:
+    stara nazwa, niepewne: Okrąglak Residence Sosnowiec, Gabriela Narutowicza 59, 41-200 Sosnowiec [ChIJ-0IlF5PaFkcRcOIIZe5Zffs]
+NIE ZNALEZIONO  ep-321     Rumiane Bistro (Calabria), Olsztyn
+NIE ZNALEZIONO  ep-327     Prosta Kuchnia (Dobre Jadło), Czeladź
+NIE ZNALEZIONO  ep-328     Queens Street Bar (American Dream), Wrocław
+  odrzucone kandydatury dla ep-328:
+    stara nazwa, niepewne: American Ice Dream Wrocław, Czekoladowa 7/9, 55-040 Bielany Wrocławskie [ChIJL26pyPfDD0cRVArcq8zNXbM]
+NIE ZNALEZIONO  ep-330     Tavola Calda Siciliana (Irlandia), Czechowice-Dziedzice
+  odrzucone kandydatury dla ep-330:
+    inne miasto: Tavola Calda Siciliana, Ludwika Waryńskiego 30, 43-502 Zabrzeg [ChIJdZU1jJqkFkcR--ASD40NDzA]
+NIE ZNALEZIONO  ep-331     To tu i To tam (Elegancko), Szczecin
+NIE ZNALEZIONO  ep-340     Koronkowa Robota (Sho Sho), Płock
+  odrzucone kandydatury dla ep-340:
+    nie gastronomia: Koronkowa Robota, Fryderyka Chopina 28, 09-400 Płock [ChIJr7HLcQBxHEcRqywj9srCjRw]
+NIE ZNALEZIONO  ep-343     Sztuka na Raz (Kulinarna Warszawka), Kępno
+NIE ZNALEZIONO  ep-344     Voila Avignon (Voila), Kraków
+NIE ZNALEZIONO  ep-345     Kolorowe Wazy (Czterech Pancernych), Biedrusko
+NIE ZNALEZIONO  ep-347     Margaret (Margaret), Wrocław
+NIE ZNALEZIONO  ep-348     Je je jeleń (Witnica), Witnica
+  odrzucone kandydatury dla ep-348:
+    stara nazwa, niepewne: Witnica, Witnica [ChIJre5uCXARB0cRdpatNlg0Jwo]
+NIE ZNALEZIONO  ep-350     Alexandria (Alexandria), Grodzisk Wielkopolski
+  odrzucone kandydatury dla ep-350:
+    inne miasto: Restauracja Alexandria „podróż od ❤️ do ❤️”, Poznańska 8, 64-200 Wolsztyn [ChIJe9O2ltTNBUcRZpA2smFcduQ]
+NIE ZNALEZIONO  ep-351     U Tasi Terleckiej (Incognito), Trzciel
+  odrzucone kandydatury dla ep-351:
+    inne miasto: Incognito, Kościuszki 4, 98-200 Sieradz [ChIJKyxjcKNfGkcRYW-9YZEahfw]
+NIE ZNALEZIONO  ep-356     Doprawiony Pancio (U Pancia), Łódź
+NIE ZNALEZIONO  ep-357     Kaszubski Polot (Cooking & Events), Czarna Dąbrówka
+NIE ZNALEZIONO  ep-358     Lasowiackie Serce (Dwa Koguty), Przędzel
+  odrzucone kandydatury dla ep-358:
+    inne miasto: Serce Lasowiackie, 19/20, 39-450 Baranów Sandomierski [ChIJ68tpqmVHPUcR5j-gEpKCOLM]
+NIE ZNALEZIONO  ep-364     Ach!!! Pomidor! (Pierożek), Grudziądz
+NIE ZNALEZIONO  ep-367     Ananas Florida Burger Bar (Burger i Spółka), Łódź
+NIE ZNALEZIONO  ep-370     Karczma u Ceprów (Karpielówka), Warszawa
+NIE ZNALEZIONO  ep-376     Sztuka Kochania Mięsa (Świńskie Sprawki), Łódź
+NIE ZNALEZIONO  ep-386     Kiełbaskownia (Via Piada), Kraków
+NIE ZNALEZIONO  ep-390     Nasyceni Nakarmieni (Głodny Polak), Rawicz
+  odrzucone kandydatury dla ep-390:
+    inne miasto: Głodny Polak, Budowniczych LGOM 59a, 59-300 Lubin [ChIJ7RLX6zNvD0cROnselKnR_nc]
+NIE ZNALEZIONO  ep-394     Jedz i Bas(z)ta (Baszta), Świdnica
+  odrzucone kandydatury dla ep-394:
+    inne miasto: Restauracja "BASZTA", Chwałkowska 1, 55-050 Sobótka [ChIJEbLHEN-1D0cRUuXNdCC2YsM]
+NIE ZNALEZIONO  ep-395     Gęsiarka (Nasze Smaki), Koronowo
+  odrzucone kandydatury dla ep-395:
+    inne miasto: Restauracja Nasze Smaki, Pyrzycka 15C, 70-892 Szczecin [ChIJJRMh4E-vAEcRj9UKRk23AdI]
+NIE ZNALEZIONO  ep-397     Maleńka Kapadocja (Worek Mąki), Gdynia
+NIE ZNALEZIONO  ep-419     Oliwa Sprawiedliwa (La Trattoria Familia), Wschowa
+  odrzucone kandydatury dla ep-419:
+    inne miasto: OLIWA SPRAWIEDLIWA Wieleń, Wczasowa 59, 64-234 Wieleń Zaobrzański [ChIJaczaSwDDBUcRJHNOx_SvyF8]
+NIE ZNALEZIONO  ep-422     Czy Kasze? (Chill), Łódź
+  odrzucone kandydatury dla ep-422:
+    stara nazwa, niepewne: NITKA Pasta - Wine & Chill, Piotrkowska 56, 90-105 Łódź [ChIJz9KJOLbLG0cRdd2alC4CyQ0]
+    stara nazwa, niepewne: Chill Massage Paweł Rembertowski, Pryncypalna 81, 93-379 Łódź [ChIJgwiJaDE1GkcRyAz4Y3Gl2cM]
+    stara nazwa, niepewne: Chill & Dive 5 Star IDC Center – Kursy nurkowania, 6 Sierpnia 74, 90-646 Łódź [ChIJRa-No541GkcR6XuIZGOh8oQ]
+    stara nazwa, niepewne: Chill in Łódź - Modern Studio with AC Private Sleeping Area - One-Bedroom Apartment with Balcony, 90-316 Łódź, Polska [ChIJH_fIiM00GkcREwHE5M7qrFM]
+NIE ZNALEZIONO  ep-434     Tawerna spod znaku Ryby (Deptak), Wejherowo
+  odrzucone kandydatury dla ep-434:
+    inne miasto: Tawerna spod znaku Ryby, Gdańska 42, 84-240 Reda [ChIJQ1auBQe7_UYRatRszIae3N0]
+
+Dopasowania z niska zgodnoscia nazw (moze to byc inny lokal w tym samym miescie).
+Zle trafienie popraw w overrides.csv (zapytanie z adresem albo status CLOSED).
+Sprawdzane tylko przy wyszukiwaniu, po zapisaniu placeId juz sie tu nie pojawia.
+
+

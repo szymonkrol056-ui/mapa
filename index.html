@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mapa Rewolucji</title>
+<meta name="theme-color" content="#1e4d3a">
+<meta name="robots" content="noindex, nofollow">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Rewolucje">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,400&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGOWANIE -->
+<section id="login" class="login hidden">
+  <div id="snow" class="snow" aria-hidden="true"></div>
+  <form id="loginForm" class="login-card" autocomplete="on">
+    <img class="login-logo" src="icon.svg" alt="" width="76" height="76">
+    <p id="holidayWish" class="holiday-wish hidden"></p>
+    <h1>Mapa Rewolucji</h1>
+    <p id="dedication" class="dedication hidden"></p>
+    <label>Login<input id="loginUser" name="username" autocomplete="username" required></label>
+    <label>Hasło<input id="loginPass" name="password" type="password" autocomplete="current-password" required></label>
+    <button type="submit" class="btn primary">Wejdź</button>
+    <p id="loginError" class="error hidden">Zły login albo hasło</p>
+  </form>
+</section>
+
+<!-- APLIKACJA -->
+<main id="app" class="app hidden">
+  <div id="map" class="map"></div>
+
+  <div class="map-tools">
+    <button id="btnLocate" class="tool" title="Gdzie jestem">📍</button>
+    <button id="btnMenu" class="tool" title="Menu">☰</button>
+  </div>
+  <div id="menu" class="menu hidden">
+    <label class="menu-item"><input type="checkbox" id="chkClosed"> Pokaż zamknięte</label>
+    <button class="menu-item" id="btnExport">Zapisz kopię zapasową</button>
+    <button class="menu-item" id="btnImport">Wczytaj kopię zapasową</button>
+    <input type="file" id="fileImport" accept="application/json" class="hidden">
+    <button class="menu-item" id="btnLogout">Wyloguj</button>
+    <div class="menu-info" id="dataInfo"></div>
+    <div class="menu-info" id="syncInfo"></div>
+  </div>
+
+  <aside id="side" class="side">
+    <button id="sideHandle" class="side-handle"><span id="sideHandleText">Odwiedzone</span></button>
+    <div class="side-inner">
+      <header class="side-head">
+        <img src="icon.svg" alt="" width="40" height="40">
+        <div><h1>Mapa Rewolucji</h1></div>
+      </header>
+      <div class="search">
+        <input id="search" type="search" placeholder="Szukaj restauracji lub miasta...">
+        <ul id="searchResults" class="search-results hidden"></ul>
+      </div>
+      <div class="stats" id="stats"></div>
+      <div class="legend">
+        <span><i class="dot-mini open"></i>do odwiedzenia</span>
+        <span><i class="dot-mini visited"></i>odwiedzone</span>
+        <span><i class="dot-mini visited x"></i>odwiedzone, już zamknięte</span>
+      </div>
+      <h2>Odwiedzone</h2>
+      <ul id="visitedList" class="visited-list"></ul>
+    </div>
+  </aside>
+
+  <section id="card" class="card hidden" aria-live="polite"></section>
+  <div id="toast" class="toast hidden"></div>
+  <div id="burst" class="burst" aria-hidden="true"></div>
+</main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="config.js"></script>
+<script src="lib.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

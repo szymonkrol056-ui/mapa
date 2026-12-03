@@ -1,0 +1,54 @@
+# Reczne poprawki, gdy Google trafi zle albo nie znajdzie lokalu.
+# id        - z pliku data/restaurants.json albo raport.txt (np. ep-123, x-bar-alpejski-warszawa)
+# zapytanie - wlasny tekst do wyszukania, najlepiej z adresem
+# status    - OPEN / CLOSED wymusza status, UNKNOWN odrzuca dopasowanie (Google podal inny lokal)
+# pomin     - 1 = nie pokazuj tej restauracji wcale
+# place_id  - konkretne miejsce w Google (z raport.txt, w nawiasach kwadratowych)
+# Przeglad dopasowan: 2026-12-03.
+id,zapytanie,status,pomin,place_id
+# --- odrzucone: Google znalazl inny lokal o podobnej nazwie ---
+ep-78,,UNKNOWN,,
+ep-252,,UNKNOWN,,
+ep-347,,UNKNOWN,,
+ep-386,,UNKNOWN,,
+# --- odrzucone po przejsciu na polska Wikipedie (2026-12-03) ---
+ep-143,,UNKNOWN,,
+ep-222,,UNKNOWN,,
+ep-321,,UNKNOWN,,
+ep-344,,UNKNOWN,,
+# --- przyjete: ta sama nazwa, sasiednia miejscowosc w adresie Google ---
+ep-74,,,,ChIJO5XW3t4TBkcRrACIHvw43Oc
+ep-139,,,,ChIJWV7JKIxlAkcRLi84Jxk34C0
+ep-153,,,,ChIJ06dzupF8BkcRs95ceNydI14
+# --- przyjete: dokladna nazwa i miasto, Google ma zly typ miejsca ---
+ep-77,,,,ChIJQdrRuAgEFEcR9gsifUoKTYQ
+ep-141,,,,ChIJodfsyfa6_UYRc2TBUoPO3F8
+# --- nowe odcinki: Google na stara nazwe podaje lokal pod nowa nazwa ---
+ep-413,,,,ChIJ231kneCEGUcRX7OVWR1jK5s
+ep-414,,,,ChIJqal5hhLfDkcRN82-jvLOK2Y
+ep-416,,,,ChIJY0rWUi7rD0cRXvtTtH_iI9E
+ep-417,,,,ChIJQ13EzCpVEUcR8nV8-3vG3q8
+ep-420,,,,ChIJW_KoXwLjEUcRjkXzglCfPWw
+ep-421,,,,ChIJcWSrKVRbFkcRySP66R3jyxM
+ep-423,,,,ChIJrVtokThDFkcRexSJ6RZd8I8
+ep-425,,,,ChIJsRAFuw7NAUcRmw7NQwmUy6c
+ep-426,,,,ChIJee93EpJFBEcR_6vYfPZGJYs
+ep-430,,,,ChIJx-xYdQcEFEcR3j2KuSsmToo
+ep-441,,,,ChIJSxXRRgA1GEcRX9zBMcwvo34
+ep-443,,,,ChIJr_wZUvPNIUcRzAgYWaVZJj8
+ep-233,,,,ChIJg4cY4-ceFEcRUr714t60IZA
+# --- przeglad nieznalezionych (2026-12-03): pewne trafienia po nowej nazwie lub adresie ---
+# ep-109 Rulandia, ten sam lokal, Google: zamkniety na stale
+ep-109,,,,ChIJM-4HdbAzEUcRgqEpA777_f8
+# ep-246 Szynk u Fojermana -> Bistro Fojermana, Rybnik
+ep-246,,,,ChIJ-yOeN_RIEUcR71S2ZCgKr_A
+# ep-314 Violi -> Restauracja BarVioli, Dzialdowo
+ep-314,,,,ChIJES55m2ulHUcRN-MjXwQgX00
+# ep-436 Szlachetna Polska Kuchnia -> Restauracja Szlachetna, Szpetal Gorny
+ep-436,,,,ChIJXXMPZXCbHEcREJrnNGIxEAo
+# ep-300 Klucha Kluche Pogania: wlasciciele wrocili do starej nazwy (eska), ten sam adres Wilcza 8
+ep-300,,,,ChIJZZxI9T2bD0cRmsR4BnGQzd8
+# Sprawdzone i odrzucone (inny adres niz w artykulach lub brak potwierdzenia): ep-395 Gesiarka
+# (Pomianowskiego 3, Google ma Stopka 7), ep-331 To Tu i To Tam (Potulicka 5, teraz Zabka),
+# ep-367 Florida Ananas (Kostki-Napierskiego 1), ep-251 Kociewskie Jadlo (Gdanska 55),
+# ep-241 Soczyste Pieczyste (zamkniete wg eska), ep-183, ep-270, ep-178, ep-202, ep-237.

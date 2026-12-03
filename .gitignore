@@ -1,0 +1,8 @@
+scripts/episodes_preview.json
+__pycache__/
+.env
+# notatki projektu z informacjami o autorze: nie publikowac
+CLAUDE.md
+CLAUDE iopis.md
+.claude/
+node_modules/
