@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T14:15:35+00:00",
+ "generated": "2026-12-07T05:31:13+00:00",
  "demo": false,
  "counts": {
   "UNKNOWN": 180,
@@ -103,10 +103,10 @@
     ]
    ],
    "rating": 4.4,
-   "ratings": 3383,
+   "ratings": 3387,
    "phone": "58 307 42 51",
    "web": "http://www.panoramagdansk.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-3",
@@ -239,7 +239,7 @@
    "ratings": 6304,
    "phone": "18 262 24 54",
    "web": "http://restauracjauzosi.com.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-8",
@@ -347,10 +347,10 @@
     ]
    ],
    "rating": 4.1,
-   "ratings": 1227,
+   "ratings": 1228,
    "phone": "81 532 11 11",
    "web": "https://jeszburgerlublin.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-11",
@@ -385,14 +385,14 @@
    "ratings": 68,
    "phone": "507 148 208",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-13",
    "episode": 13,
    "season": 2,
    "oldName": "Wook and Roll",
-   "name": "Phi-To",
+   "name": "Pho co",
    "town": "Warszawa",
    "airdate": "2010-10-02",
    "result": "Nieudana",
@@ -496,7 +496,7 @@
    "ratings": 406,
    "phone": "95 757 10 20",
    "web": "https://restauracja-slowianska.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-16",
@@ -531,7 +531,7 @@
    "ratings": 166,
    "phone": "534 703 370",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-18",
@@ -560,7 +560,7 @@
    "episode": 20,
    "season": 2,
    "oldName": "Czarcia Łapa",
-   "name": "Czarcia Łapa La Cucina Angelina",
+   "name": "Czarcia Łapa La Cuccina de Angelina",
    "town": "Lublin",
    "airdate": "2010-11-27",
    "result": "Udana",
@@ -659,7 +659,7 @@
    "ratings": 1793,
    "phone": "58 303 97 10",
    "web": "http://restauracjatabun.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-22",
@@ -745,10 +745,10 @@
     ]
    ],
    "rating": 4.4,
-   "ratings": 6498,
+   "ratings": 6500,
    "phone": "519 166 270",
    "web": "https://tawernadominikanska.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-23",
@@ -834,10 +834,10 @@
     ]
    ],
    "rating": 4.5,
-   "ratings": 7895,
+   "ratings": 7901,
    "phone": "18 206 29 79",
    "web": "https://www.facebook.com/Barbara.Obrochtowka/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-24",
@@ -926,7 +926,7 @@
    "ratings": 2561,
    "phone": "502 545 967",
    "web": "https://www.podprosiakiem.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-25",
@@ -1026,10 +1026,10 @@
     ]
    ],
    "rating": 4.2,
-   "ratings": 1306,
+   "ratings": 1307,
    "phone": "44 723 33 22",
    "web": "https://alchemik-restauracja.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-28",
@@ -1207,7 +1207,7 @@
    "ratings": 1295,
    "phone": "600 003 334",
    "web": "http://www.ogrodynadnarwia.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-38",
@@ -1326,7 +1326,7 @@
    "ratings": null,
    "phone": "",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-46",
@@ -1412,10 +1412,10 @@
     ]
    ],
    "rating": 4.2,
-   "ratings": 6089,
+   "ratings": 6090,
    "phone": "81 501 45 78",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-47",
@@ -1439,7 +1439,7 @@
    "ratings": 3395,
    "phone": "660 147 603",
    "web": "https://polany.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-48",
@@ -1556,7 +1556,7 @@
    "ratings": 1588,
    "phone": "696 739 729",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-51",
@@ -1683,7 +1683,7 @@
    "ratings": 606,
    "phone": "883 520 700",
    "web": "https://corum.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-59",
@@ -1761,10 +1761,10 @@
     ]
    ],
    "rating": 4.3,
-   "ratings": 1659,
+   "ratings": 1663,
    "phone": "792 977 150",
    "web": "http://www.namaste-india.eu/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-60",
@@ -1849,11 +1849,11 @@
      0
     ]
    ],
-   "rating": 4.6,
-   "ratings": 159,
+   "rating": 4.7,
+   "ratings": 160,
    "phone": "34 328 19 98",
    "web": "http://www.nieznanice.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-61",
@@ -1931,10 +1931,10 @@
     ]
    ],
    "rating": 4.3,
-   "ratings": 1888,
+   "ratings": 1890,
    "phone": "695 925 411",
    "web": "https://karczma-pod-losiem.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-62",
@@ -1992,7 +1992,7 @@
    "ratings": 8,
    "phone": "693 993 043",
    "web": "https://www.facebook.com/RestauracjaObora/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-65",
@@ -2078,10 +2078,10 @@
     ]
    ],
    "rating": 4.7,
-   "ratings": 788,
+   "ratings": 790,
    "phone": "510 556 510",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-66",
@@ -2189,10 +2189,10 @@
     ]
    ],
    "rating": 4.5,
-   "ratings": 1759,
+   "ratings": 1761,
    "phone": "61 425 66 81",
    "web": "http://www.leo-libra.gniezno.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-69",
@@ -2270,10 +2270,10 @@
     ]
    ],
    "rating": 4.5,
-   "ratings": 3603,
+   "ratings": 3605,
    "phone": "512 044 211",
    "web": "http://www.trattoriadatadeusz.com/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-70",
@@ -2401,7 +2401,7 @@
    "ratings": 2140,
    "phone": "89 621 81 65",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-74",
@@ -2425,7 +2425,7 @@
    "ratings": 1485,
    "phone": "536 538 040",
    "web": "http://www.villatoscania.com/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-75",
@@ -2511,10 +2511,10 @@
     ]
    ],
    "rating": 4.5,
-   "ratings": 3487,
+   "ratings": 3490,
    "phone": "22 414 44 41",
    "web": "http://www.gaumarjos.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-76",
@@ -2600,10 +2600,10 @@
     ]
    ],
    "rating": 4.2,
-   "ratings": 4545,
+   "ratings": 4546,
    "phone": "512 384 512",
    "web": "https://www.facebook.com/FolklorSwojskieJadlo/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-77",
@@ -2717,10 +2717,10 @@
     ]
    ],
    "rating": 4.3,
-   "ratings": 2591,
+   "ratings": 2595,
    "phone": "607 071 122",
    "web": "https://www.facebook.com/SchabowyRaz/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-80",
@@ -2809,7 +2809,7 @@
    "ratings": 251,
    "phone": "605 447 447",
    "web": "https://www.facebook.com/restauracjamagistrat/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-81",
@@ -2879,10 +2879,10 @@
     ]
    ],
    "rating": 4.5,
-   "ratings": 1687,
+   "ratings": 1688,
    "phone": "62 757 77 07",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-82",
@@ -2993,7 +2993,7 @@
    "ratings": 1240,
    "phone": "13 443 66 77",
    "web": "http://www.uschabinskiej.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-85",
@@ -3099,10 +3099,10 @@
     ]
    ],
    "rating": 4.5,
-   "ratings": 3838,
+   "ratings": 3839,
    "phone": "609 133 232",
    "web": "https://www.facebook.com/Restauracja.Malinowka/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-88",
@@ -3210,10 +3210,10 @@
     ]
    ],
    "rating": 4.5,
-   "ratings": 3526,
+   "ratings": 3528,
    "phone": "797 317 279",
    "web": "http://starykredens.com/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-91",
@@ -3316,10 +3316,10 @@
     ]
    ],
    "rating": 3.9,
-   "ratings": 2604,
+   "ratings": 2605,
    "phone": "692 459 399",
    "web": "https://www.facebook.com/jablonkalodz/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-93",
@@ -3337,7 +3337,7 @@
    "episode": 94,
    "season": 8,
    "oldName": "Sielska Zagroda",
-   "name": "Zagroda Gdańska",
+   "name": "Sielska Zagroda",
    "town": "Nowy Dwór Gdański",
    "airdate": "2013-09-26",
    "result": "Udana",
@@ -3416,10 +3416,10 @@
     ]
    ],
    "rating": 3.8,
-   "ratings": 1324,
+   "ratings": 1325,
    "phone": "572 760 066",
    "web": "https://karczmasielskazagroda.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-95",
@@ -3505,10 +3505,10 @@
     ]
    ],
    "rating": 4.1,
-   "ratings": 1388,
+   "ratings": 1390,
    "phone": "82 565 14 12",
    "web": "http://hotellwow-chelm.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-96",
@@ -3560,7 +3560,7 @@
    "ratings": 1250,
    "phone": "502 272 288",
    "web": "https://tinyurl.com/yc8y3ybp",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-98",
@@ -3649,7 +3649,7 @@
    "ratings": 799,
    "phone": "506 203 430",
    "web": "https://www.barzigi.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-99",
@@ -3735,10 +3735,10 @@
     ]
    ],
    "rating": 4.5,
-   "ratings": 4559,
+   "ratings": 4560,
    "phone": "668 242 770",
    "web": "http://www.goraca-kielbasiarnia.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-100",
@@ -3846,10 +3846,10 @@
     ]
    ],
    "rating": 4.5,
-   "ratings": 3840,
+   "ratings": 3842,
    "phone": "89 758 61 25",
    "web": "http://www.klobuk.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-103",
@@ -3949,7 +3949,7 @@
    "ratings": 1198,
    "phone": "780 089 007",
    "web": "http://ararat.warszawa.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-105",
@@ -4035,10 +4035,10 @@
     ]
    ],
    "rating": 4.7,
-   "ratings": 8268,
+   "ratings": 8282,
    "phone": "503 398 399",
    "web": "https://marilyn-bar.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-106",
@@ -4127,7 +4127,7 @@
    "ratings": null,
    "phone": "",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-107",
@@ -4283,7 +4283,7 @@
    "ratings": 477,
    "phone": "609 090 033",
    "web": "https://www.facebook.com/profile.php?id=61556952129692",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-113",
@@ -4301,7 +4301,7 @@
    "episode": 114,
    "season": 9,
    "oldName": "Pod Zamkiem",
-   "name": "Pod Rycerzem",
+   "name": "Pod Zamkiem",
    "town": "Kętrzyn",
    "airdate": "2014-05-01",
    "result": "Udana",
@@ -4380,17 +4380,17 @@
     ]
    ],
    "rating": 3.9,
-   "ratings": 2107,
+   "ratings": 2108,
    "phone": "89 752 31 17",
    "web": "https://www.zajazd.ketrzyn.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-115",
    "episode": 115,
    "season": 9,
    "oldName": "OdNowa",
-   "name": "Chleb & Sól",
+   "name": "Chleb i Sól",
    "town": "Bochnia",
    "airdate": "2014-05-08",
    "result": "Udana",
@@ -4494,7 +4494,7 @@
    "ratings": 3716,
    "phone": "32 328 85 30",
    "web": "http://www.zajazdcountry.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-121",
@@ -4633,7 +4633,7 @@
    "ratings": 1448,
    "phone": "82 565 23 21",
    "web": "https://www.gesia.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-126",
@@ -4651,7 +4651,7 @@
    "episode": 127,
    "season": 10,
    "oldName": "Rancho Pod Strusiem",
-   "name": "Zakątek emu",
+   "name": "Rancho Pod Strusiem",
    "town": "Bielsko-Biała",
    "airdate": "2014-10-30",
    "result": "Udana",
@@ -4662,7 +4662,7 @@
    "episode": 128,
    "season": 10,
    "oldName": "Karczma Śląska",
-   "name": "Pyza Śląska",
+   "name": "Karczma Śląska",
    "town": "Dąbrowa Górnicza",
    "airdate": "2014-11-06",
    "result": "Udana",
@@ -4712,7 +4712,7 @@
    "ratings": 157,
    "phone": "29 752 36 50",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-132",
@@ -4804,10 +4804,10 @@
     ]
    ],
    "rating": 4,
-   "ratings": 1127,
+   "ratings": 1129,
    "phone": "735 912 950",
    "web": "http://podzlotymaniolem.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-135",
@@ -4850,17 +4850,17 @@
    "hours": [],
    "periods": [],
    "rating": 4,
-   "ratings": 1781,
+   "ratings": 1780,
    "phone": "880 503 503",
    "web": "https://mlyn-bytow.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-138",
    "episode": 138,
    "season": 11,
    "oldName": "Polskie Ranczo",
-   "name": "Zakątek Polski",
+   "name": "Polskie Ranczo",
    "town": "Bestwinka",
    "airdate": "2015-04-16",
    "result": "Udana",
@@ -4939,10 +4939,10 @@
     ]
    ],
    "rating": 4.7,
-   "ratings": 1842,
+   "ratings": 1843,
    "phone": "32 214 16 90",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-139",
@@ -5031,7 +5031,7 @@
    "ratings": 567,
    "phone": "58 687 32 22",
    "web": "https://www.google.com/url?sa=t&source=web&rct=j&url=https://restaurantguru.com/amp/Restauracja-REMUS-Karsin&ved=2ahUKEwiMgY-crt3xAhVhoosKHeARA5kQFjAUegQIKRAC&usg=AOvVaw0upB-dB2flLdKTpvCqSwGJ&ampcf=1",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-140",
@@ -5110,7 +5110,7 @@
    "episode": 146,
    "season": 12,
    "oldName": "Tbilisi",
-   "name": "U Nowej Zelandii",
+   "name": "Tbilisi",
    "town": "Warszawa",
    "airdate": "2015-09-10",
    "result": "Udana",
@@ -5228,10 +5228,10 @@
     ]
    ],
    "rating": 4.3,
-   "ratings": 4477,
+   "ratings": 4479,
    "phone": "33 858 67 02",
    "web": "http://www.facebook.pl/owceiroza",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-150",
@@ -5465,7 +5465,7 @@
    "ratings": 1247,
    "phone": "793 323 222",
    "web": "http://www.zwyczajna.com.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-162",
@@ -5543,10 +5543,10 @@
     ]
    ],
    "rating": 4.3,
-   "ratings": 2671,
+   "ratings": 2674,
    "phone": "91 455 33 77",
    "web": "http://www.aramia.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-163",
@@ -5643,10 +5643,10 @@
     ]
    ],
    "rating": 4.3,
-   "ratings": 1541,
+   "ratings": 1545,
    "phone": "731 400 402",
    "web": "http://zawijanebistro.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-165",
@@ -5752,10 +5752,10 @@
     ]
    ],
    "rating": 4.7,
-   "ratings": 2410,
+   "ratings": 2412,
    "phone": "733 488 111",
    "web": "https://www.facebook.com/ZAPIEKANE-1565249497128732/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-168",
@@ -5841,10 +5841,10 @@
     ]
    ],
    "rating": 3.7,
-   "ratings": 1174,
+   "ratings": 1175,
    "phone": "668 525 541",
    "web": "http://karczma-sidlo.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-169",
@@ -5989,7 +5989,7 @@
    "ratings": 2016,
    "phone": "796 865 884",
    "web": "http://www.restauracjawietnamskaphuc.com/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-174",
@@ -6158,11 +6158,11 @@
      0
     ]
    ],
-   "rating": 4,
-   "ratings": 1925,
+   "rating": 3.9,
+   "ratings": 1927,
    "phone": "601 308 602",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-183",
@@ -6259,10 +6259,10 @@
     ]
    ],
    "rating": 4.7,
-   "ratings": 3682,
+   "ratings": 3683,
    "phone": "511 305 512",
    "web": "http://www.twojakolejka.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-185",
@@ -6359,10 +6359,10 @@
     ]
    ],
    "rating": 4.5,
-   "ratings": 4126,
+   "ratings": 4128,
    "phone": "693 802 211",
    "web": "http://pysznastajenka.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-187",
@@ -6451,7 +6451,7 @@
    "ratings": 529,
    "phone": "515 281 508",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-188",
@@ -6540,7 +6540,7 @@
    "ratings": 4410,
    "phone": "601 624 661",
    "web": "http://www.bistronafali.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-189",
@@ -6676,7 +6676,7 @@
    "ratings": 2892,
    "phone": "888 686 808",
    "web": "https://www.lanonnasiciliana.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-195",
@@ -6813,7 +6813,7 @@
    "ratings": 581,
    "phone": "665 855 523",
    "web": "https://pl-pl.facebook.com/GospodaJagoda/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-200",
@@ -6899,10 +6899,10 @@
     ]
    ],
    "rating": 4.3,
-   "ratings": 1648,
+   "ratings": 1649,
    "phone": "575 104 183",
    "web": "https://restauracjalizawka.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-201",
@@ -6981,7 +6981,7 @@
    "ratings": 990,
    "phone": "570 149 774",
    "web": "https://ilpino.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-204",
@@ -7067,10 +7067,10 @@
     ]
    ],
    "rating": 4.5,
-   "ratings": 3298,
+   "ratings": 3300,
    "phone": "32 307 44 22",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-205",
@@ -7181,7 +7181,7 @@
    "ratings": 297,
    "phone": "500 411 443",
    "web": "http://www.hotelukiel.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-208",
@@ -7262,7 +7262,7 @@
    "ratings": 882,
    "phone": "32 724 82 99",
    "web": "https://www.facebook.com/PIZZERIAMAGILIANA/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-209",
@@ -7384,10 +7384,10 @@
     ]
    ],
    "rating": 4.5,
-   "ratings": 2381,
+   "ratings": 2382,
    "phone": "606 260 732",
    "web": "http://www.ziemiabranska.com/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-214",
@@ -7480,10 +7480,10 @@
    "hours": [],
    "periods": [],
    "rating": 5,
-   "ratings": 3,
+   "ratings": 4,
    "phone": "",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-221",
@@ -7602,10 +7602,10 @@
     ]
    ],
    "rating": 4.7,
-   "ratings": 560,
+   "ratings": 561,
    "phone": "789 435 962",
    "web": "http://gospodakaczkizawoda.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-225",
@@ -7686,7 +7686,7 @@
    "ratings": 1329,
    "phone": "578 586 928",
    "web": "https://www.trattoria-lodz.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-226",
@@ -7749,7 +7749,7 @@
    "ratings": 5,
    "phone": "",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-230",
@@ -7827,10 +7827,10 @@
     ]
    ],
    "rating": 4.4,
-   "ratings": 4202,
+   "ratings": 4206,
    "phone": "530 606 912",
    "web": "http://czestochowskakwasnica.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-231",
@@ -7882,7 +7882,7 @@
    "ratings": 18,
    "phone": "",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-234",
@@ -7982,10 +7982,10 @@
     ]
    ],
    "rating": 4.2,
-   "ratings": 1234,
+   "ratings": 1235,
    "phone": "513 697 398",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-237",
@@ -8163,10 +8163,10 @@
     ]
    ],
    "rating": 4.3,
-   "ratings": 61,
-   "phone": "",
+   "ratings": 62,
+   "phone": "697 682 541",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-246",
@@ -8255,7 +8255,7 @@
    "ratings": 755,
    "phone": "505 358 119",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-247",
@@ -8341,10 +8341,10 @@
     ]
    ],
    "rating": 4.7,
-   "ratings": 1808,
+   "ratings": 1809,
    "phone": "22 415 33 77",
    "web": "http://www.bistrogranat.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-248",
@@ -8433,7 +8433,7 @@
    "ratings": 358,
    "phone": "501 228 589",
    "web": "http://www.dorestauracji.pl/lokal/kawice/restauracje/2789/paradiso_restauracja_organizacja_imprez_okolicznosciowych.html",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-249",
@@ -8522,7 +8522,7 @@
    "ratings": 1507,
    "phone": "81 746 68 78",
    "web": "http://pysznyzajazd.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-250",
@@ -8603,7 +8603,7 @@
    "ratings": 223,
    "phone": "664 751 870",
    "web": "https://www.facebook.com/Ober%C5%BCa-dawno-dawno-temu-729651460736685/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-251",
@@ -8706,7 +8706,7 @@
    "ratings": 40,
    "phone": "735 267 103",
    "web": "https://www.facebook.com/people/pierogarnia-u-marty/100057535716315/?locale=pl_pl",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-254",
@@ -8787,7 +8787,7 @@
    "ratings": 521,
    "phone": "666 184 222",
    "web": "https://www.pomidor-spaghettibar.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-255",
@@ -8879,7 +8879,7 @@
    "ratings": 1159,
    "phone": "55 233 33 33",
    "web": "http://restauracjazlotejajo.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-257",
@@ -8968,7 +8968,7 @@
    "ratings": 591,
    "phone": "62 735 45 60",
    "web": "https://www.bestbar-ostrowwlkp.eu/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-258",
@@ -9052,7 +9052,7 @@
    "ratings": 747,
    "phone": "663 403 721",
    "web": "https://zajazdflorencja.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-260",
@@ -9169,10 +9169,10 @@
     ]
    ],
    "rating": 4.4,
-   "ratings": 861,
+   "ratings": 862,
    "phone": "507 113 434",
    "web": "https://www.gospodapodrumianymjablkiem.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-264",
@@ -9275,7 +9275,7 @@
    "ratings": 993,
    "phone": "666 011 511",
    "web": "https://www.vintunawawa.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-267",
@@ -9327,7 +9327,7 @@
    "ratings": 2604,
    "phone": "785 136 119",
    "web": "https://www.facebook.com/KarzmaDuszniki/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-270",
@@ -9445,11 +9445,11 @@
      0
     ]
    ],
-   "rating": 4.3,
-   "ratings": 880,
+   "rating": 4.2,
+   "ratings": 881,
    "phone": "782 200 782",
    "web": "http://lisikura.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-274",
@@ -9561,10 +9561,10 @@
     ]
    ],
    "rating": 4.4,
-   "ratings": 856,
+   "ratings": 859,
    "phone": "731 770 333",
    "web": "https://www.dibufala.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-277",
@@ -9645,7 +9645,7 @@
    "ratings": 482,
    "phone": "510 411 702",
    "web": "https://www.facebook.com/Bistro-Fio%C5%82ek-2031202013610630/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-278",
@@ -9748,7 +9748,7 @@
    "ratings": 1231,
    "phone": "794 754 998",
    "web": "http://szynknabogato.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-281",
@@ -9789,7 +9789,7 @@
    "ratings": 333,
    "phone": "62 740 31 03",
    "web": "https://tlustyindyk.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-283",
@@ -9858,7 +9858,7 @@
    "ratings": 13,
    "phone": "601 488 147",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-287",
@@ -9955,10 +9955,10 @@
     ]
    ],
    "rating": 4.7,
-   "ratings": 2567,
+   "ratings": 2570,
    "phone": "508 778 887",
    "web": "https://www.facebook.com/restauracjaimber",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-289",
@@ -10111,10 +10111,10 @@
     ]
    ],
    "rating": 4.5,
-   "ratings": 1216,
+   "ratings": 1219,
    "phone": "572 673 737",
    "web": "http://www.makaimagia.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-295",
@@ -10203,7 +10203,7 @@
    "ratings": 762,
    "phone": "512 119 073",
    "web": "https://doprawionejablkiem.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-296",
@@ -10284,17 +10284,9 @@
     "czwartek: 13:00–20:00",
     "piątek: Zamknięte",
     "sobota: Zamknięte",
-    "niedziela: 13:00–20:00"
+    "niedziela: Zamknięte"
    ],
    "periods": [
-    [
-     0,
-     13,
-     0,
-     0,
-     20,
-     0
-    ],
     [
      2,
      13,
@@ -10321,10 +10313,10 @@
     ]
    ],
    "rating": 4.8,
-   "ratings": 36,
+   "ratings": 35,
    "phone": "692 872 505",
    "web": "https://www.facebook.com/profile.php?id=61573367542856",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-301",
@@ -10376,7 +10368,7 @@
     "środa: 07:30–20:00",
     "czwartek: 07:00–20:00",
     "piątek: 07:00–20:00",
-    "sobota: Zamknięte",
+    "sobota: 09:00–17:00",
     "niedziela: Zamknięte"
    ],
    "periods": [
@@ -10419,13 +10411,21 @@
      5,
      20,
      0
+    ],
+    [
+     6,
+     9,
+     0,
+     6,
+     17,
+     0
     ]
    ],
    "rating": 4.3,
    "ratings": 540,
    "phone": "",
    "web": "http://www.zielone-rykowisko.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-304",
@@ -10503,10 +10503,10 @@
     ]
    ],
    "rating": 4.2,
-   "ratings": 615,
+   "ratings": 616,
    "phone": "692 714 761",
    "web": "https://bigosuczar.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-305",
@@ -10553,11 +10553,11 @@
    "googleUrl": "https://maps.google.com/?cid=17134672835539866305&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
    "status": "OPEN",
    "hours": [
-    "poniedziałek: 12:00–18:00",
-    "wtorek: 12:00–18:00",
-    "środa: 12:00–18:00",
-    "czwartek: 12:00–18:00",
-    "piątek: 12:00–18:00",
+    "poniedziałek: Zamknięte",
+    "wtorek: 12:00–17:00",
+    "środa: 12:00–17:00",
+    "czwartek: 12:00–17:00",
+    "piątek: 12:00–17:00",
     "sobota: 12:00–19:00",
     "niedziela: 12:00–19:00"
    ],
@@ -10571,19 +10571,11 @@
      0
     ],
     [
-     1,
-     12,
-     0,
-     1,
-     18,
-     0
-    ],
-    [
      2,
      12,
      0,
      2,
-     18,
+     17,
      0
     ],
     [
@@ -10591,7 +10583,7 @@
      12,
      0,
      3,
-     18,
+     17,
      0
     ],
     [
@@ -10599,7 +10591,7 @@
      12,
      0,
      4,
-     18,
+     17,
      0
     ],
     [
@@ -10607,7 +10599,7 @@
      12,
      0,
      5,
-     18,
+     17,
      0
     ],
     [
@@ -10620,10 +10612,10 @@
     ]
    ],
    "rating": 4.3,
-   "ratings": 795,
+   "ratings": 796,
    "phone": "734 800 008",
    "web": "http://www.magnoliajawor.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-308",
@@ -10701,10 +10693,10 @@
     ]
    ],
    "rating": 4.4,
-   "ratings": 2109,
+   "ratings": 2111,
    "phone": "67 256 72 60",
    "web": "https://www.facebook.com/KarczmaGege",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-309",
@@ -10777,7 +10769,7 @@
    "ratings": 53,
    "phone": "536 707 070",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-310",
@@ -10858,7 +10850,7 @@
    "ratings": 512,
    "phone": "600 241 887",
    "web": "https://www.facebook.com/Bistro-Tajemniczy-Staw-101033012243182/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-311",
@@ -10936,10 +10928,10 @@
     ]
    ],
    "rating": 4.5,
-   "ratings": 4131,
+   "ratings": 4148,
    "phone": "661 845 676",
    "web": "https://bistropodpaprykakarpacz.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-312",
@@ -11042,7 +11034,7 @@
    "ratings": 553,
    "phone": "601 644 339",
    "web": "https://barvioli.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-315",
@@ -11142,7 +11134,7 @@
    "ratings": 1831,
    "phone": "510 811 123",
    "web": "https://www.facebook.com/profile.php?id=100076173995099",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-317",
@@ -11245,10 +11237,10 @@
     ]
    ],
    "rating": 4.1,
-   "ratings": 3244,
+   "ratings": 3245,
    "phone": "605 278 687",
    "web": "http://ghvinoispiew.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-319",
@@ -11351,10 +11343,10 @@
     ]
    ],
    "rating": 4.1,
-   "ratings": 1416,
+   "ratings": 1417,
    "phone": "14 643 53 16",
    "web": "http://www.staropolska.org/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-321",
@@ -11417,10 +11409,10 @@
     ]
    ],
    "rating": 4.4,
-   "ratings": 4872,
+   "ratings": 4885,
    "phone": "505 012 069",
    "web": "https://www.iwgory.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-324",
@@ -11509,7 +11501,7 @@
    "ratings": 178,
    "phone": "",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-325",
@@ -11595,10 +11587,10 @@
     ]
    ],
    "rating": 4.3,
-   "ratings": 1152,
+   "ratings": 1153,
    "phone": "888 141 000",
    "web": "http://www.zielonywietnam.com.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-326",
@@ -11684,10 +11676,10 @@
     ]
    ],
    "rating": 4,
-   "ratings": 880,
+   "ratings": 881,
    "phone": "515 202 431",
    "web": "http://www.bujanipizza.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-327",
@@ -11790,7 +11782,7 @@
    "ratings": 787,
    "phone": "77 415 04 05",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-330",
@@ -11898,10 +11890,10 @@
     ]
    ],
    "rating": 4.6,
-   "ratings": 1740,
+   "ratings": 1743,
    "phone": "44 777 50 25",
    "web": "https://knajpkaczuszka.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-333",
@@ -12004,10 +11996,10 @@
     ]
    ],
    "rating": 4.6,
-   "ratings": 2942,
+   "ratings": 2944,
    "phone": "720 754 466",
    "web": "https://www.facebook.com/RestauracjaSakartvelo/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-335",
@@ -12048,7 +12040,7 @@
    "ratings": 36,
    "phone": "601 829 762",
    "web": "http://www.hotellimba.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-337",
@@ -12129,7 +12121,7 @@
    "ratings": 33,
    "phone": "690 542 862",
    "web": "https://bistropodprzykrywka.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-338",
@@ -12215,10 +12207,10 @@
     ]
    ],
    "rating": 4.5,
-   "ratings": 831,
+   "ratings": 833,
    "phone": "512 069 613",
    "web": "https://www.facebook.com/bistrobrylancik",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-339",
@@ -12304,10 +12296,10 @@
     ]
    ],
    "rating": 4.1,
-   "ratings": 678,
+   "ratings": 679,
    "phone": "515 800 207",
    "web": "https://www.facebook.com/Restauracja-Czw%C3%B3rka-112510024420396/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-340",
@@ -12391,7 +12383,7 @@
    "ratings": 783,
    "phone": "602 759 509",
    "web": "https://www.facebook.com/Spaghetteria-Cucina-Italiana-101295751757243",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-342",
@@ -12477,10 +12469,10 @@
     ]
    ],
    "rating": 4.6,
-   "ratings": 1562,
+   "ratings": 1563,
    "phone": "508 403 300",
    "web": "http://www.ugebalskich.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-343",
@@ -12629,11 +12621,11 @@
      0
     ]
    ],
-   "rating": 4.3,
-   "ratings": 644,
+   "rating": 4.4,
+   "ratings": 646,
    "phone": "607 331 718",
    "web": "https://www.facebook.com/profile.php?id=100089499165329",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-350",
@@ -12744,7 +12736,7 @@
    "ratings": 1149,
    "phone": "791 634 564",
    "web": "http://bistrorozkosz.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-353",
@@ -12867,7 +12859,7 @@
    "ratings": 402,
    "phone": "573 263 570",
    "web": "https://www.facebook.com/profile.php?id=100057556415542",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-356",
@@ -12995,10 +12987,10 @@
     ]
    ],
    "rating": 4.4,
-   "ratings": 2181,
+   "ratings": 2182,
    "phone": "505 327 029",
    "web": "https://pekatachata.eatbu.com/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-361",
@@ -13093,10 +13085,10 @@
     ]
    ],
    "rating": 4.4,
-   "ratings": 1743,
+   "ratings": 1748,
    "phone": "727 345 997",
    "web": "https://www.dziadekdoorzechow.com.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-363",
@@ -13177,7 +13169,7 @@
    "ratings": 765,
    "phone": "736 362 737",
    "web": "https://www.facebook.com/profile.php?id=100063469269882",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-364",
@@ -13269,7 +13261,7 @@
    "ratings": 670,
    "phone": "42 236 16 44",
    "web": "https://www.przystanekitalia.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-366",
@@ -13386,7 +13378,7 @@
    "ratings": 114,
    "phone": "",
    "web": "https://www.facebook.com/p/%C5%9ALED%C5%B9-TEN-BAR-61552586947566/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-369",
@@ -13464,10 +13456,10 @@
     ]
    ],
    "rating": 4.7,
-   "ratings": 1536,
+   "ratings": 1541,
    "phone": "570 016 657",
    "web": "https://www.facebook.com/bistrogdanska",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-370",
@@ -13590,10 +13582,10 @@
     ]
    ],
    "rating": 4.6,
-   "ratings": 901,
+   "ratings": 902,
    "phone": "797 149 783",
    "web": "https://www.facebook.com/bistropyrpyrpyr",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-374",
@@ -13682,7 +13674,7 @@
    "ratings": 421,
    "phone": "504 226 270",
    "web": "https://www.facebook.com/BistroKoszykiNT",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-375",
@@ -13760,10 +13752,10 @@
     ]
    ],
    "rating": 4.5,
-   "ratings": 1362,
+   "ratings": 1363,
    "phone": "696 560 307",
    "web": "https://www.facebook.com/share/1DwssXgTUy/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-376",
@@ -13798,7 +13790,7 @@
    "ratings": 442,
    "phone": "726 387 237",
    "web": "https://www.facebook.com/Restauracja-Go%C5%9Bciniec-Mysz%C4%99cin-108393895067070/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-378",
@@ -13876,10 +13868,10 @@
     ]
    ],
    "rating": 4.5,
-   "ratings": 504,
+   "ratings": 505,
    "phone": "790 285 427",
    "web": "https://www.facebook.com/profile.php?id=100094202528862",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-379",
@@ -13957,10 +13949,10 @@
     ]
    ],
    "rating": 4.6,
-   "ratings": 905,
+   "ratings": 906,
    "phone": "694 287 290",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-380",
@@ -13984,7 +13976,7 @@
    "ratings": 324,
    "phone": "516 465 385",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-381",
@@ -14065,7 +14057,7 @@
    "ratings": 387,
    "phone": "",
    "web": "http://piccownia.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-382",
@@ -14089,7 +14081,7 @@
    "ratings": 1,
    "phone": "",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-383",
@@ -14113,7 +14105,7 @@
    "ratings": 147,
    "phone": "609 940 390",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-384",
@@ -14191,10 +14183,10 @@
     ]
    ],
    "rating": 4.7,
-   "ratings": 983,
+   "ratings": 985,
    "phone": "573 086 888",
    "web": "http://bayerlandhaus.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-385",
@@ -14283,7 +14275,7 @@
    "ratings": 1106,
    "phone": "42 651 39 75",
    "web": "http://www.kasprzaka-antonio.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-386",
@@ -14380,10 +14372,10 @@
     ]
    ],
    "rating": 4,
-   "ratings": 836,
+   "ratings": 837,
    "phone": "731 212 161",
    "web": "https://kaczesekrety.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-388",
@@ -14469,7 +14461,7 @@
    "ratings": 5,
    "phone": "",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-393",
@@ -14555,10 +14547,10 @@
     ]
    ],
    "rating": 4.4,
-   "ratings": 1917,
+   "ratings": 1920,
    "phone": "43 829 39 67",
    "web": "https://zajazdpolskiedrogi.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-394",
@@ -14658,10 +14650,10 @@
     ]
    ],
    "rating": 4.6,
-   "ratings": 894,
+   "ratings": 893,
    "phone": "534 159 611",
    "web": "https://www.facebook.com/bistrozalewajka/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-397",
@@ -14767,10 +14759,10 @@
     ]
    ],
    "rating": 4.5,
-   "ratings": 240,
+   "ratings": 241,
    "phone": "880 644 034",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-400",
@@ -14856,10 +14848,10 @@
     ]
    ],
    "rating": 4.5,
-   "ratings": 956,
+   "ratings": 957,
    "phone": "33 851 18 88",
-   "web": "http://www.slaskicysorz.pl/",
-   "infoDate": "2026-12-03"
+   "web": "http://slaskicysorz.pl/",
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-401",
@@ -14955,10 +14947,10 @@
     ]
    ],
    "rating": 4.3,
-   "ratings": 1318,
+   "ratings": 1324,
    "phone": "698 901 190",
    "web": "https://asiabox.pl/menu/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-404",
@@ -15061,10 +15053,10 @@
     ]
    ],
    "rating": 4.4,
-   "ratings": 402,
+   "ratings": 404,
    "phone": "535 946 750",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-406",
@@ -15170,7 +15162,7 @@
    "ratings": 99,
    "phone": "690 652 565",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-408",
@@ -15256,10 +15248,10 @@
     ]
    ],
    "rating": 4.3,
-   "ratings": 387,
+   "ratings": 389,
    "phone": "694 275 555",
    "web": "http://www.bistrogalert.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-409",
@@ -15282,7 +15274,7 @@
     "wtorek: 13:00–21:00",
     "środa: 13:00–21:00",
     "czwartek: 13:00–21:00",
-    "piątek: 13:00–22:00",
+    "piątek: 12:30–22:00",
     "sobota: 13:00–22:00",
     "niedziela: 13:00–21:00"
    ],
@@ -15321,8 +15313,8 @@
     ],
     [
      5,
-     13,
-     0,
+     12,
+     30,
      5,
      22,
      0
@@ -15337,10 +15329,10 @@
     ]
    ],
    "rating": 4.4,
-   "ratings": 821,
+   "ratings": 826,
    "phone": "459 759 859",
    "web": "https://tuttifelici.pl/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-410",
@@ -15421,7 +15413,7 @@
    "ratings": 243,
    "phone": "733 385 007",
    "web": "https://www.facebook.com/profile.php?id=100083721237744&sk=about",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-411",
@@ -15511,7 +15503,7 @@
    "ratings": 182,
    "phone": "697 977 763",
    "web": "https://www.facebook.com/p/Szynk-u-Basi-Fink-100063622472436/?locale=pl_PL",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-413",
@@ -15565,10 +15557,10 @@
     ]
    ],
    "rating": 4.5,
-   "ratings": 758,
+   "ratings": 759,
    "phone": "530 111 900",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-414",
@@ -15641,7 +15633,7 @@
    "ratings": 268,
    "phone": "792 995 665",
    "web": "https://www.tiktok.com/@mariola.ceglinska?_r=1&_t=ZN-97GSAoDpMcI",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-415",
@@ -15690,7 +15682,7 @@
    "ratings": 272,
    "phone": "",
    "web": "https://www.facebook.com/profile.php?id=61588567102651",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-416",
@@ -15779,7 +15771,7 @@
    "ratings": 302,
    "phone": "573 832 744",
    "web": "https://www.facebook.com/profile.php?id=100095354795409",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-417",
@@ -15865,10 +15857,10 @@
     ]
    ],
    "rating": 4.4,
-   "ratings": 570,
+   "ratings": 571,
    "phone": "601 441 873",
    "web": "https://www.facebook.com/share/1MNqWRgNJs/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-418",
@@ -15957,7 +15949,7 @@
    "ratings": 195,
    "phone": "603 290 432",
    "web": "http://galop.goodresto.app/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-419",
@@ -16054,10 +16046,10 @@
     ]
    ],
    "rating": 4.8,
-   "ratings": 3080,
+   "ratings": 3082,
    "phone": "731 786 956",
    "web": "https://www.google.com/url?sa=i&source=web&rct=j&url=https://www.facebook.com/pizzeriaCherryPepperoni/&ved=2ahUKEwipnva3xP-TAxWaHxAIHbubDmcQy_kOegQIAxAB&opi=89978449&cd&psig=AOvVaw3Q_v2TPBKXCz7Apl44PQx7&ust=1776881201639000",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-421",
@@ -16143,10 +16135,10 @@
     ]
    ],
    "rating": 4.7,
-   "ratings": 530,
+   "ratings": 535,
    "phone": "531 435 040",
    "web": "https://koronkowakajzerka.eatbu.com/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-422",
@@ -16235,10 +16227,10 @@
     ]
    ],
    "rating": 4,
-   "ratings": 1393,
+   "ratings": 1394,
    "phone": "502 281 664",
    "web": "https://www.kolorowykogucik.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-424",
@@ -16324,10 +16316,10 @@
     ]
    ],
    "rating": 4.3,
-   "ratings": 1380,
+   "ratings": 1381,
    "phone": "514 098 912",
    "web": "http://www.kiszkagra.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-425",
@@ -16416,7 +16408,7 @@
    "ratings": 397,
    "phone": "881 425 252",
    "web": "https://tymianek-koszalin.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-426",
@@ -16522,7 +16514,7 @@
    "ratings": 249,
    "phone": "503 565 636",
    "web": "https://kroliczyogrod.com/blekitny-krolik-restauracja/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-428",
@@ -16634,10 +16626,10 @@
     ]
    ],
    "rating": 4.5,
-   "ratings": 1723,
+   "ratings": 1721,
    "phone": "33 858 36 36",
    "web": "https://czeskapomojemu.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-431",
@@ -16743,7 +16735,7 @@
    "ratings": 759,
    "phone": "509 756 856",
    "web": "http://www.pizzamarysin.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-433",
@@ -16766,8 +16758,8 @@
     "wtorek: 14:00–20:00",
     "środa: 14:00–20:00",
     "czwartek: 14:00–20:00",
-    "piątek: 12:00–18:00",
-    "sobota: 00:30–20:00",
+    "piątek: 14:00–20:00",
+    "sobota: 14:00–20:00",
     "niedziela: 14:00–20:00"
    ],
    "periods": [
@@ -16805,26 +16797,26 @@
     ],
     [
      5,
-     12,
+     14,
      0,
      5,
-     18,
+     20,
      0
     ],
     [
      6,
+     14,
      0,
-     30,
      6,
      20,
      0
     ]
    ],
    "rating": 3.3,
-   "ratings": 207,
+   "ratings": 213,
    "phone": "536 781 673",
    "web": "http://frelkaihanys.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-434",
@@ -16921,10 +16913,10 @@
     ]
    ],
    "rating": 4.6,
-   "ratings": 560,
+   "ratings": 565,
    "phone": "666 298 989",
    "web": "https://gospodadzikiefiolki.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-436",
@@ -16994,10 +16986,10 @@
     ]
    ],
    "rating": 4.6,
-   "ratings": 576,
+   "ratings": 579,
    "phone": "514 179 540",
    "web": "https://restauracja-szlachetna.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-437",
@@ -17067,10 +17059,10 @@
     ]
    ],
    "rating": 4.5,
-   "ratings": 101,
+   "ratings": 102,
    "phone": "666 210 274",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-438",
@@ -17156,10 +17148,10 @@
     ]
    ],
    "rating": 4.5,
-   "ratings": 2697,
+   "ratings": 2708,
    "phone": "537 912 212",
    "web": "http://www.pomodoropizza.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-439",
@@ -17245,10 +17237,10 @@
     ]
    ],
    "rating": 4.6,
-   "ratings": 1087,
+   "ratings": 1090,
    "phone": "796 509 595",
    "web": "http://www.chrupkijungto.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-440",
@@ -17334,10 +17326,10 @@
     ]
    ],
    "rating": 4.3,
-   "ratings": 132,
+   "ratings": 138,
    "phone": "58 380 01 13",
    "web": "https://www.bistronapromie.pl/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-441",
@@ -17415,10 +17407,10 @@
     ]
    ],
    "rating": 3.8,
-   "ratings": 76,
+   "ratings": 77,
    "phone": "882 807 828",
    "web": "https://www.facebook.com/profile.php?id=61569321478389&locale=pl_PL",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-442",
@@ -17504,10 +17496,10 @@
     ]
    ],
    "rating": 4.7,
-   "ratings": 133,
+   "ratings": 139,
    "phone": "732 839 002",
    "web": "https://www.instagram.com/bistropastwisko?exln=NmFsOGhuOWYyYnNz",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-443",
@@ -17585,10 +17577,10 @@
     ]
    ],
    "rating": 4.2,
-   "ratings": 227,
+   "ratings": 228,
    "phone": "799 048 757",
    "web": "",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   },
   {
    "id": "ep-444",
@@ -17674,10 +17666,10 @@
     ]
    ],
    "rating": 4.8,
-   "ratings": 4450,
+   "ratings": 4507,
    "phone": "512 795 000",
    "web": "http://smaki-indii.com/",
-   "infoDate": "2026-12-03"
+   "infoDate": "2026-12-07"
   }
  ]
 }

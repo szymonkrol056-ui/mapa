@@ -17,7 +17,7 @@ NIE ZNALEZIONO  ep-6       Pod Arsenałem (Pod Arsenałem), Toruń
 NIE ZNALEZIONO  ep-8       Alpejska Dolina (Grande Azzurro), Warszawa
 NIE ZNALEZIONO  ep-9       Pod Żaglami (Pod Żaglami), Olsztyn
 NIE ZNALEZIONO  ep-11      Cinamon Cafe (Cinamon Cafe), Racibórz
-NIE ZNALEZIONO  ep-13      Phi-To (Wook and Roll), Warszawa
+NIE ZNALEZIONO  ep-13      Pho co (Wook and Roll), Warszawa
 NIE ZNALEZIONO  ep-14      Zamkowa (Zamkowa), Toruń
   odrzucone kandydatury dla ep-14:
     nie gastronomia: Wola Zamkowa, Wola Zamkowa, 87-100 Toruń [ChIJFUfnI-A0A0cRzTC_K3u6fpM]
@@ -128,8 +128,8 @@ NIE ZNALEZIONO  ep-124     Pod cielakiem (El Mundo), Gdańsk
 NIE ZNALEZIONO  ep-126     Francja Elegancja (Szachownica), Poznań
   odrzucone kandydatury dla ep-126:
     stara nazwa, niepewne: SZACHOWNICA, Aleje Jana Pawła II 16, 64-100 Leszno [ChIJR4L4QkeYBUcRMivDz6HSHWQ]
-NIE ZNALEZIONO  ep-127     Zakątek emu (Rancho Pod Strusiem), Bielsko-Biała
-NIE ZNALEZIONO  ep-128     Pyza Śląska (Karczma Śląska), Dąbrowa Górnicza
+NIE ZNALEZIONO  ep-127     Rancho Pod Strusiem (Rancho Pod Strusiem), Bielsko-Biała
+NIE ZNALEZIONO  ep-128     Karczma Śląska (Karczma Śląska), Dąbrowa Górnicza
 NIE ZNALEZIONO  ep-129     Cechowa (Cechowa), Złotów
   odrzucone kandydatury dla ep-129:
     nie gastronomia: Cechowa, Cechowa, 77-400 Złotów [ChIJ0WS56QzFA0cR7O2VwzVZl3o]
@@ -157,9 +157,7 @@ NIE ZNALEZIONO  ep-144     Zielarnia (Zielarnia), Olsztynek
 NIE ZNALEZIONO  ep-145     Czardasz (Czardasz), Gdańsk
   odrzucone kandydatury dla ep-145:
     inne miasto: Czardasz, Czerniejewska 4, 62-302 Września [ChIJLdW3PWDpBEcRQOiH1Aud-IY]
-NIE ZNALEZIONO  ep-146     U Nowej Zelandii (Tbilisi), Warszawa
-  odrzucone kandydatury dla ep-146:
-    nie gastronomia: Ambasada Nowej Zelandii, Al. Ujazdowskie 51, 00-536 Warszawa [ChIJmcHIg_DMHkcR66xQv3IzJms]
+NIE ZNALEZIONO  ep-146     Tbilisi (Tbilisi), Warszawa
 NIE ZNALEZIONO  ep-148     Charlie's Star (Charlie's), Nowy Dwór Mazowiecki
   odrzucone kandydatury dla ep-148:
     inne miasto: Charlie’s | Food Truck, aleja Piasta 26, 77-400 Złotów [ChIJ2YdYO_bFA0cRFhCLzDn1LnM]

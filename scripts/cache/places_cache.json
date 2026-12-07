@@ -34534,5 +34534,53 @@
     }
    }
   ]
+ },
+ "Pho co Warszawa": {
+  "t": "2026-12-07",
+  "p": [
+   {
+    "id": "ChIJ3Xb5SW_MHkcRT2114lb00lA",
+    "types": [
+     "neighborhood",
+     "political"
+    ],
+    "formattedAddress": "Stare Miasto, Warszawa",
+    "location": {
+     "latitude": 52.2477331,
+     "longitude": 21.0136079
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=5823985922147183951&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "displayName": {
+     "text": "Stare Miasto",
+     "languageCode": "pl"
+    }
+   }
+  ]
+ },
+ "U Jędzy Kraków": {
+  "t": "2026-12-07",
+  "p": [
+   {
+    "id": "ChIJH78El61EFkcR8U4bMRZOq2w",
+    "types": [
+     "family_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "Wodna 17, 30-556 Kraków",
+    "location": {
+     "latitude": 50.035159,
+     "longitude": 19.9710473
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=7830438234333859569&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "CLOSED_PERMANENTLY",
+    "displayName": {
+     "text": "Karczma Mario",
+     "languageCode": "pl"
+    }
+   }
+  ]
  }
 }
