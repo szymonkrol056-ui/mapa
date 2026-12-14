@@ -30,6 +30,8 @@ NIE ZNALEZIONO  ep-25      Peper's (Peper's), Białystok
 NIE ZNALEZIONO  ep-26      Kuchnia i Wino (Kuchnia i Wino), Pszczyna
 NIE ZNALEZIONO  ep-28      Indian Ocean (Indian Ocean), Poznań
 NIE ZNALEZIONO  ep-30      U Samuela (Valencia), Warszawa
+  odrzucone kandydatury dla ep-30:
+    stara nazwa, niepewne: POL VALENCIA S.L., Astronomów 3/Pok. 410, 01-402 Warszawa [ChIJdzcPHg3LHkcRWts-8q5gRQM]
 NIE ZNALEZIONO  ep-31      Edelweiss (U Jędzy), Kraków
   odrzucone kandydatury dla ep-31:
     nie gastronomia: Edelweiss - Agencja reklamowa, producent POS, agencja kreatywna, Kosiarzy 4, 30-731 Kraków [ChIJAbhJDXxEFkcRrrXiz16aJ4M]

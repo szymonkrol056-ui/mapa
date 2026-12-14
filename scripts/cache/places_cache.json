@@ -32148,7 +32148,7 @@
   ]
  },
  "¡Mama olé! Białogard": {
-  "t": "2026-12-03",
+  "t": "2026-12-14",
   "p": [
    {
     "id": "ChIJW5D8nFRLAEcRQ2kGNCMRWdI",
@@ -32164,7 +32164,7 @@
      "longitude": 15.9854319
     },
     "googleMapsUri": "https://maps.google.com/?cid=15157164863786477891&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "businessStatus": "OPERATIONAL",
+    "businessStatus": "CLOSED_PERMANENTLY",
     "displayName": {
      "text": "Bistro Mamá ¡Olé!",
      "languageCode": "pl"
@@ -32719,7 +32719,7 @@
   ]
  },
  "Śliwkowa Bobowa Bobowa": {
-  "t": "2026-12-03",
+  "t": "2026-12-14",
   "p": [
    {
     "id": "ChIJiRlAKwDrPUcRR9gAnhXWpxI",
@@ -32737,7 +32737,7 @@
      "longitude": 20.9430657
     },
     "googleMapsUri": "https://maps.google.com/?cid=1344278402126895175&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "businessStatus": "OPERATIONAL",
+    "businessStatus": "CLOSED_PERMANENTLY",
     "displayName": {
      "text": "Karczma Śliwkowa Bobowa",
      "languageCode": "pl"
@@ -34579,6 +34579,73 @@
     "displayName": {
      "text": "Karczma Mario",
      "languageCode": "pl"
+    }
+   }
+  ]
+ },
+ "Valencia Warszawa": {
+  "t": "2026-12-14",
+  "p": [
+   {
+    "id": "ChIJGWO6BCfNHkcRlpjj5AIKJ8c",
+    "types": [
+     "spanish_restaurant",
+     "european_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "Grzybowska 56, 00-844 Warszawa",
+    "location": {
+     "latitude": 52.2347987,
+     "longitude": 20.9874393
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=14350449745185708182&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "Sobremesa Tapas Bar Browary Warszawskie",
+     "languageCode": "pl"
+    }
+   },
+   {
+    "id": "ChIJk7t0-sQyGUcR5_6X_nV-T3Y",
+    "types": [
+     "liquor_store",
+     "food",
+     "point_of_interest",
+     "store",
+     "establishment"
+    ],
+    "formattedAddress": "Olkuska 7, 02-604 Warszawa",
+    "location": {
+     "latitude": 52.199030099999995,
+     "longitude": 21.0226553
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=8525171664883285735&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "Winkolekcja – wina, alkohole mocne, napoje bezalkoholowe",
+     "languageCode": "pl"
+    }
+   },
+   {
+    "id": "ChIJdzcPHg3LHkcRWts-8q5gRQM",
+    "types": [
+     "point_of_interest",
+     "service",
+     "establishment"
+    ],
+    "formattedAddress": "Astronomów 3/Pok. 410, 01-402 Warszawa",
+    "location": {
+     "latitude": 52.2413921,
+     "longitude": 20.9445419
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=235700860011600730&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "POL VALENCIA S.L.",
+     "languageCode": "es"
     }
    }
   ]

@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-07T05:31:13+00:00",
+ "generated": "2026-12-14T06:03:54+00:00",
  "demo": false,
  "counts": {
   "UNKNOWN": 180,
-  "OPEN": 179,
+  "OPEN": 177,
   "TEMP_CLOSED": 8,
-  "CLOSED": 77
+  "CLOSED": 79
  },
  "restaurants": [
   {
@@ -8354,7 +8354,7 @@
    "name": "Karczma Kurak z Pieca",
    "town": "Kawice",
    "airdate": "2019-03-28",
-   "result": "Pół na pół",
+   "result": "Nieudana",
    "placeId": "ChIJGxS6nW91D0cROUC4uwLH0Us",
    "lat": 51.231283,
    "lng": 16.423294,
@@ -8635,7 +8635,7 @@
    "name": "Bistro Gniecione",
    "town": "Nowogard",
    "airdate": "2019-05-02",
-   "result": "Pół na pół",
+   "result": "Nieudana",
    "placeId": "ChIJ_-Ac2TyOAEcRJdalrhNmOIA",
    "lat": 53.66444,
    "lng": 15.124914,
@@ -13105,71 +13105,7 @@
    "address": "Grunwaldzka 19, 78-200 Białogard, Polska",
    "googleName": "Bistro Mamá ¡Olé!",
    "googleUrl": "https://maps.google.com/?cid=15157164863786477891&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-   "status": "OPEN",
-   "hours": [
-    "poniedziałek: Zamknięte",
-    "wtorek: 11:00–17:00",
-    "środa: 11:00–17:00",
-    "czwartek: 11:00–17:00",
-    "piątek: 11:00–19:00",
-    "sobota: 11:00–19:00",
-    "niedziela: 13:00–17:00"
-   ],
-   "periods": [
-    [
-     0,
-     13,
-     0,
-     0,
-     17,
-     0
-    ],
-    [
-     2,
-     11,
-     0,
-     2,
-     17,
-     0
-    ],
-    [
-     3,
-     11,
-     0,
-     3,
-     17,
-     0
-    ],
-    [
-     4,
-     11,
-     0,
-     4,
-     17,
-     0
-    ],
-    [
-     5,
-     11,
-     0,
-     5,
-     19,
-     0
-    ],
-    [
-     6,
-     11,
-     0,
-     6,
-     19,
-     0
-    ]
-   ],
-   "rating": 4.5,
-   "ratings": 765,
-   "phone": "736 362 737",
-   "web": "https://www.facebook.com/profile.php?id=100063469269882",
-   "infoDate": "2026-12-07"
+   "status": "CLOSED"
   },
   {
    "id": "ep-364",
@@ -14074,14 +14010,7 @@
    "address": "Grunwaldzka 2, 38-350 Bobowa, Polska",
    "googleName": "Karczma Śliwkowa Bobowa",
    "googleUrl": "https://maps.google.com/?cid=1344278402126895175&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-   "status": "OPEN",
-   "hours": [],
-   "periods": [],
-   "rating": 5,
-   "ratings": 1,
-   "phone": "",
-   "web": "",
-   "infoDate": "2026-12-07"
+   "status": "CLOSED"
   },
   {
    "id": "ep-383",
@@ -15959,7 +15888,7 @@
    "name": "Oliwa Sprawiedliwa",
    "town": "Wschowa",
    "airdate": "2026-03-05",
-   "result": "Pół na pół",
+   "result": "Udana",
    "status": "UNKNOWN"
   },
   {
@@ -17425,7 +17354,7 @@
    "lat": 49.60851,
    "lng": 19.12292,
    "address": "Kościuszki 19, 34-350 Węgierska Górka, Polska",
-   "googleName": "Bistro pastwisko",
+   "googleName": "Bistro po Kuchennych Rewolucjach",
    "googleUrl": "https://maps.google.com/?cid=2520053796217398070&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
    "status": "OPEN",
    "hours": [
