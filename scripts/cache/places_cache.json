@@ -34649,5 +34649,140 @@
     }
    }
   ]
+ },
+ "Chimichurri American House Częstochowa": {
+  "t": "2026-12-21",
+  "p": [
+   {
+    "id": "ChIJ-V9mmPS1EEcRup_XxhGUZu8",
+    "types": [
+     "fast_food_restaurant",
+     "meal_delivery",
+     "food_delivery",
+     "american_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "aleja Wolności 1, 42-202 Częstochowa",
+    "location": {
+     "latitude": 50.811589399999995,
+     "longitude": 19.1185884
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=17250638226760638394&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "AMERICAN CHEESESTEAK",
+     "languageCode": "pl"
+    }
+   },
+   {
+    "id": "ChIJy8EZAni2EEcRbvVhAp3QeGU",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "2 Ks J Popieluszki St, 42-200 Częstochowa",
+    "location": {
+     "latitude": 50.8133537,
+     "longitude": 19.1047457
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=7311823367804417390&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "RESTAURACJA",
+     "languageCode": "fr"
+    }
+   },
+   {
+    "id": "ChIJESLvExy1EEcRQBoal8xW2Fg",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "Aleja Najświętszej Maryi Panny 32, 42-200 Częstochowa",
+    "location": {
+     "latitude": 50.812241500000006,
+     "longitude": 19.116494400000004
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=6401962307015547456&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "Grill&Wine",
+     "languageCode": "pl"
+    }
+   },
+   {
+    "id": "ChIJM7x_dLC3EEcROIe0MR5LQY0",
+    "types": [
+     "restaurant",
+     "polish_restaurant",
+     "european_restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "7 Kamienic 11/3, 42-226 Częstochowa",
+    "location": {
+     "latitude": 50.8102162,
+     "longitude": 19.1004887
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=10178499225889048376&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "Polska Restauracja Pod Koronami Częstochowa",
+     "languageCode": "pl"
+    }
+   },
+   {
+    "id": "ChIJA_dvDAa1EEcRG2X4yNA5Xmg",
+    "types": [
+     "eastern_european_restaurant",
+     "european_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "Aleja Najświętszej Maryi Panny 73, 42-217 Częstochowa",
+    "location": {
+     "latitude": 50.811949399999996,
+     "longitude": 19.1064197
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=7520511996643009819&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "Chinkalnia Restauracja Gruzińska",
+     "languageCode": "en"
+    }
+   }
+  ]
+ },
+ "Dwa Koguty Przędzel": {
+  "t": "2026-12-21",
+  "p": [
+   {
+    "id": "ChIJA1Vaqr3VPEcR6nSyIl--rrw",
+    "types": [
+     "locality",
+     "political"
+    ],
+    "formattedAddress": "Przędzel",
+    "location": {
+     "latitude": 50.494279899999995,
+     "longitude": 22.217712
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=13596013640891397354&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "displayName": {
+     "text": "Przędzel",
+     "languageCode": "pl"
+    }
+   }
+  ]
  }
 }

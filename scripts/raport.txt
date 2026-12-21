@@ -301,7 +301,7 @@ NIE ZNALEZIONO  ep-278     Fest Bar (Amore Mio), Chorzów
 NIE ZNALEZIONO  ep-279     Zdolne Łapy (Chicken Flow), Łapy
   odrzucone kandydatury dla ep-279:
     inne miasto: Usługi budowlane - Zdolne Łapy Roman Sikorski, Szafirowa 14, 62-302 Września [ChIJqwME63DpBEcRRjX3gowcu88]
-NIE ZNALEZIONO  ep-283     Chimmichuri American House (Diavolo), Częstochowa
+NIE ZNALEZIONO  ep-283     Chimichurri American House (Diavolo), Częstochowa
   odrzucone kandydatury dla ep-283:
     inne miasto: Diavolo, St. Batorego 48, 41-506 Chorzów [ChIJa2LvCrzNFkcRGFRD6JI7-aQ]
 NIE ZNALEZIONO  ep-287     Dzik Dzik Dzik (Wielkopolanka), Barlinek
