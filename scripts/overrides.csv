@@ -52,3 +52,44 @@ ep-300,,,,ChIJZZxI9T2bD0cRmsR4BnGQzd8
 # (Pomianowskiego 3, Google ma Stopka 7), ep-331 To Tu i To Tam (Potulicka 5, teraz Zabka),
 # ep-367 Florida Ananas (Kostki-Napierskiego 1), ep-251 Kociewskie Jadlo (Gdanska 55),
 # ep-241 Soczyste Pieczyste (zamkniete wg eska), ep-183, ep-270, ep-178, ep-202, ep-237.
+# --- przeglad nieznalezionych (2026-12-23), zrodla: eska.pl, naekranie.pl, se.pl, gazety regionalne ---
+# Przeprowadzki (Google mial lokal, ale w innej miejscowosci):
+# ep-434 Tawerna spod znaku Ryby: z Wejherowa do Redy, Gdanska 42 (naekranie.pl, se.pl)
+ep-434,,,,ChIJQ1auBQe7_UYRatRszIae3N0
+# ep-350 Alexandria "podroz od serca do serca": z Grodziska Wlkp. do Wolsztyna, Poznanska 8 (se.pl)
+ep-350,,,,ChIJe9O2ltTNBUcRZpA2smFcduQ
+# ep-191 Biala Choina: wlasciciele wrocili do nazwy Zajazd w Straznicy, ta sama miejscowosc
+ep-191,,,,ChIJZ9Sprei6FkcR73UV7VcnhJA
+# Nowa nazwa albo adres z artykulow. Google sprawdzi przy odswiezeniu, czy dziala:
+# pierwszy wynik jest przyjmowany tylko, gdy to gastronomia o pasujacej nazwie.
+# ep-128 Karczma Slaska -> Pyza Slaska (dziennikzachodni.pl)
+ep-128,"Pyza Śląska, Długa 46a, Dąbrowa Górnicza",,,
+# ep-348 Je je jelen -> Lesna Biesiada, ci sami wlasciciele (gazetalubuska.pl)
+ep-348,"Leśna Biesiada, plac Zabłockiego 5, Witnica",,,
+ep-370,"Karczma u Ceprów, Indiry Gandhi 11, Warszawa",,,
+ep-419,"Trattoria Oliwa Sprawiedliwa, Kazimierza Wielkiego 2a, Wschowa",,,
+ep-358,"Gospoda Lasowiackie Serce, Mickiewicza 290, Przędzel",,,
+ep-343,"Bar Sztuka na Raz, Warszawska 32, Kępno",,,
+ep-327,"Bistro Prosta Kuchnia, Szpitalna 8, Czeladź",,,
+ep-315,"Dobrze na Okrągło, Narutowicza 59, Sosnowiec",,,
+ep-312,"Pełen Rondel, 11 Listopada 48, Grodzisk Mazowiecki",,,
+ep-299,"Bistro Niezłe Kino, aleja Zwycięstwa 238, Gdynia",,,
+ep-279,"Gospoda Zdolne Łapy, Łapy",,,
+ep-267,"Bistro Prosto z Targu, Rynek 8, Człuchów",,,
+ep-265,"Bistro W Kapuście, plac Narutowicza 1, Płock",,,
+ep-100,"Restauracja Beka, Kasztanowa 3, Puck",,,
+ep-93,"Restauracja Kurnik, Garncarska 19, Słupsk",,,
+ep-52,"Restauracja Syrenka, Marynarki Polskiej 33A, Ustka",,,
+# Potwierdzone zamkniecia (nie szukac): 422 Czy Kasze, 397 Malenka Kapadocja, 394 Baszta,
+# 390 Nasyceni Nakarmieni, 386 Kielbaskownia, 364 Ach Pomidor, 357 Kaszubski Polot,
+# 356 Doprawiony Pancio, 351 U Tasi Terleckiej, 345 Kolorowe Wazy (pozar), 340 Koronkowa Robota,
+# 330 Tavola Calda, 328 Queens Street Bar, 313 Bar Agata, 305 Szynk pod Cycokiem,
+# 301 Slaskie Niebo, 292 Caponata, 291 Kolorowe Patelnie, 278 Fest Bar, 260 BarSzcz,
+# 255 Cuba Banana, 242 Zar Tandoori, 235 Wloszczyzna, 234 Alladin's, 222 By the Way,
+# 218 Biala Karczma, 217 Kielbasa i sznurek, 205 Utarte, 192 Walkowane, 176 Montenegro,
+# 172 Papalina, 156 Dzika Swinia, 154 Chrup Chrup Kartofel, 145 Czardasz, 140 Urlop,
+# 124 Pod cielakiem, 121 Mio Angel, 113 Bochenek, 71 Jodlowa Gora, 56 Samui, 55 Laboratorium Pizza,
+# 54 Greek Zorbas, 32 Barcelonka, 31 Edelweiss, 30 U Samuela, 25 Peper's, 18 Paroles Paroles,
+# 14 Zamkowa, 13 Pho co, 8 Alpejska Dolina, 6 Pod Arsenalem, 1 Dziki Mlyn.
+# Do recznego sprawdzenia (hotel o starej nazwie, nie wiadomo czy jest restauracja):
+# ep-214 Sztufada -> Pensjonat Kanion (Szklarska Poreba), ep-290 Zloty Pikling -> Hotel Mikolajek (Slupsk).

@@ -268,6 +268,21 @@ class HelpersTest(unittest.TestCase):
         partial = place("E", "Dziki Bar Mleczny", "Dzika 1, 00-001 Warszawa")
         self.assertEqual(bd.score(partial, ["Dziki Młyn"], "Warszawa")[0], 0)
 
+    def test_manual_query_needs_matching_name(self):
+        ep = {"name": "Je je jeleń", "oldName": "Witnica", "town": "Witnica"}
+        q = "Leśna Biesiada, plac Zabłockiego 5, Witnica"
+        good = place("ok", "Restauracja Leśna Biesiada", "plac Zabłockiego 5, 66-460 Witnica")
+        shop = place("shop", "Żabka", "plac Zabłockiego 5, 66-460 Witnica", types=("store",))
+        other = place("other", "Pizzeria Roma", "plac Zabłockiego 5, 66-460 Witnica")
+
+        class Api:
+            def __init__(self, res): self.res = res
+            def search(self, query, fresh=False): return self.res if query == q else []
+
+        self.assertEqual(bd.match(Api([good]), ep, {"zapytanie": q})[0]["id"], "ok")
+        self.assertIsNone(bd.match(Api([shop]), ep, {"zapytanie": q})[0])   # nie gastronomia
+        self.assertIsNone(bd.match(Api([other]), ep, {"zapytanie": q})[0])  # inna nazwa
+
     def test_rich_fields(self):
         p = copy.deepcopy(RICH)
         p["regularOpeningHours"]["periods"] = [{"open": {"day": 0, "hour": 0, "minute": 0}}]

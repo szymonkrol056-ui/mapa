@@ -194,11 +194,16 @@
         state.byId[r.id] = r;
       }
     });
-    // odwiedzone, ktorych juz nie ma w danych: pokazujemy z zapisanej kopii jako zamkniete
+    // odwiedzone, ktorych nie ma w danych: wlasne (dodane plusem) albo juz zniknely z listy
     Object.keys(state.visits).forEach(function (id) {
       if (!state.byId[id]) {
         var s = state.visits[id].snap;
-        if (s && typeof s.lat === "number") {
+        if (s && s.custom && typeof s.lat === "number") {
+          state.byId[id] = {
+            id: id, name: s.name, town: s.town || "", lat: s.lat, lng: s.lng,
+            address: s.address || "", status: "OPEN", custom: true
+          };
+        } else if (s && typeof s.lat === "number") {
           state.byId[id] = {
             id: id, name: s.name, oldName: s.oldName, town: s.town,
             lat: s.lat, lng: s.lng, address: s.address || "",
@@ -224,12 +229,15 @@
       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
     }).addTo(state.map);
     state.layer = L.layerGroup().addTo(state.map);
-    state.map.on("click", function () { closeCard(); closeMenu(); });
+    state.map.on("click", function (e) {
+      if (state.picking) { placeDraft(e.latlng); return; }
+      closeCard(); closeMenu();
+    });
   }
 
   function markerKind(r) {
     var visited = !!state.visits[r.id];
-    if (visited) return isClosed(r) ? "visited x" : "visited";
+    if (visited) return isClosed(r) ? "visited x" : (r.custom ? "visited own" : "visited");
     if (isClosed(r)) return state.showClosed ? "closed" : null;
     return "open";
   }
@@ -275,13 +283,18 @@
 
   // ------------------------------------------------------------ panel boczny
   function renderSide() {
+    // postep liczymy tylko dla restauracji z programu, wlasne pokazujemy osobno
     var all = Object.keys(state.byId).map(function (k) { return state.byId[k]; });
-    var openCount = all.filter(function (r) { return !isClosed(r); }).length;
+    var openCount = all.filter(function (r) { return !isClosed(r) && !r.custom; }).length;
     var visitedIds = Object.keys(state.visits).filter(function (id) { return state.byId[id]; });
-    var visitedOpen = visitedIds.filter(function (id) { return !isClosed(state.byId[id]); }).length;
+    var visitedOpen = visitedIds.filter(function (id) {
+      var r = state.byId[id];
+      return !isClosed(r) && !r.custom;
+    }).length;
+    var ownCount = visitedIds.filter(function (id) { return state.byId[id].custom; }).length;
 
     var pct = openCount ? Math.round(100 * visitedOpen / openCount) : 0;
-    var closedVisited = visitedIds.length - visitedOpen;
+    var closedVisited = visitedIds.length - visitedOpen - ownCount;
     var towns = {};
     visitedIds.forEach(function (id) { towns[state.byId[id].town] = 1; });
     var nTowns = Object.keys(towns).length;
@@ -294,6 +307,7 @@
       (visitedIds.length ? '<div class="progress-extra">' +
         nTowns + " " + plural(nTowns, "miejscowość", "miejscowości", "miejscowości") +
         (closedVisited ? " · " + closedVisited + " " + plural(closedVisited, "już zamknięta", "już zamknięte", "już zamkniętych") : "") +
+        (ownCount ? " · " + ownCount + " " + plural(ownCount, "własna", "własne", "własnych") : "") +
         '</div>' : "") +
       '</div>';
 
@@ -364,6 +378,10 @@
   // ------------------------------------------------------------ wizytowka
   function closeCard() {
     state.openId = null;
+    if (state.draft) {  // niezapisana wlasna restauracja: usun pinezke
+      state.map.removeLayer(state.draft.pin);
+      state.draft = null;
+    }
     $("card").innerHTML = "";  // zeby gwiazdki i notatka nie przeszly do nastepnej restauracji
     $("card").classList.add("hidden");
     document.body.classList.remove("card-open");
@@ -516,7 +534,8 @@
     var v = state.visits[r.id];
     var gUrl = (d && d.googleMapsUri) || googleLink(r);
     var statusLine;
-    if (r.gone) statusLine = '<span class="pill closed">Nie ma jej już na liście</span>';
+    if (r.custom) statusLine = '<span class="pill ok">Dodana przez Ciebie</span>';
+    else if (r.gone) statusLine = '<span class="pill closed">Nie ma jej już na liście</span>';
     else if (r.status === "CLOSED") statusLine = '<span class="pill closed">Zamknięta na stałe</span>';
     else if (r.status === "UNKNOWN") statusLine = '<span class="pill closed">Brak w Google, pewnie zamknięta</span>';
     else if (r.status === "TEMP_CLOSED") statusLine = '<span class="pill warn">Chwilowo zamknięta</span>';
@@ -534,7 +553,14 @@
     if (r.episode) ep.push("odcinek " + r.episode);
     if (r.airdate) ep.push(/^\d{4}-\d{2}-\d{2}/.test(r.airdate) ? fmtDate(r.airdate) : r.airdate);
 
-    var html =
+    var html = r.draft ? (
+      '<div class="card-close-wrap"><button class="card-close" aria-label="Zamknij">×</button></div>' +
+      '<div class="card-body">' +
+      '<h3>Nowa restauracja</h3>' +
+      '<div class="muted small">Pinezkę na mapie możesz przesunąć palcem, jeśli trzeba.</div>' +
+      visitBlock(r, null) +
+      '</div>'
+    ) :
       '<div class="card-close-wrap"><button class="card-close" aria-label="Zamknij">×</button></div>' +
       photosBlock(d) +
       '<div class="card-body">' +
@@ -585,7 +611,11 @@
   // ------------------------------------------------------------ ocena
   function visitBlock(r, v) {
     var rating = v ? v.rating : 0;
+    var own = r.custom ?
+      '<label class="small">Nazwa restauracji<input id="visitName" maxlength="80" value="' + esc(r.name || "") + '"></label>' +
+      '<label class="small">Miejscowość<input id="visitTown" maxlength="60" value="' + esc(r.town || "") + '"></label>' : "";
     return '<form class="visit" id="visitForm">' +
+      own +
       '<h4>' + (v ? "Twoja ocena" : "Oceń restaurację") + '</h4>' +
       '<div class="star-input" id="starInput" data-value="' + rating + '">' +
       [1, 2, 3, 4, 5].map(function (i) {
@@ -612,7 +642,17 @@
     $("visitForm").onsubmit = function (e) {
       e.preventDefault();
       var val = +box.getAttribute("data-value");
+      if (r.custom) {
+        var nm = $("visitName").value.trim();
+        if (!nm) { toast("Wpisz nazwę restauracji"); $("visitName").focus(); return; }
+        r.name = nm;
+        r.town = $("visitTown").value.trim();
+      }
       if (!val) { toast("Wybierz liczbę gwiazdek"); return; }
+      if (r.draft) {  // nowa wlasna restauracja staje sie zwykla kropka na mapie
+        delete r.draft;
+        state.byId[r.id] = r;
+      }
       var wasVisited = !!state.visits[r.id];
       state.visits[r.id] = {
         rating: val,
@@ -620,7 +660,8 @@
         note: $("visitNote").value.trim(),
         snap: {
           name: r.name, oldName: r.oldName, town: r.town, lat: r.lat, lng: r.lng,
-          address: r.address, googleUrl: r.googleUrl, placeId: r.placeId
+          address: r.address, googleUrl: r.googleUrl, placeId: r.placeId,
+          custom: r.custom || undefined
         },
         t: Date.now()
       };
@@ -645,11 +686,53 @@
       state.deleted[r.id] = Date.now();
       saveLocal();
       scheduleSync();
-      if (r.gone) { delete state.byId[r.id]; renderMarkers(); }
+      if (r.gone || r.custom) { delete state.byId[r.id]; renderMarkers(); }
       else refreshMarker(r.id);
       renderSide();
       closeCard();
     };
+  }
+
+  // ------------------------------------------------------------ wlasna restauracja (przycisk +)
+  // Zapisuje sie jak zwykla ocena (id "w-...", snap.custom = true), wiec trafia do chmury
+  // i do kopii zapasowej bez zadnych zmian w formacie danych.
+  function startPicking() {
+    closeCard(); closeMenu();
+    document.body.classList.remove("side-open");
+    state.picking = true;
+    document.body.classList.add("picking");
+    $("pickBar").classList.remove("hidden");
+  }
+
+  function stopPicking() {
+    state.picking = false;
+    document.body.classList.remove("picking");
+    $("pickBar").classList.add("hidden");
+  }
+
+  function placeDraft(latlng) {
+    stopPicking();
+    closeCard();
+    var r = {
+      id: "w-" + Date.now().toString(36), name: "", town: "", address: "",
+      lat: +latlng.lat.toFixed(6), lng: +latlng.lng.toFixed(6),
+      status: "OPEN", custom: true, draft: true
+    };
+    var pin = L.marker(latlng, {
+      draggable: true, zIndexOffset: 1000,
+      icon: L.divIcon({ className: "", html: '<span class="draft-pin">📌</span>', iconSize: [34, 34], iconAnchor: [9, 32] })
+    }).addTo(state.map);
+    pin.on("dragend", function () {
+      var p = pin.getLatLng();
+      r.lat = +p.lat.toFixed(6); r.lng = +p.lng.toFixed(6);
+    });
+    state.draft = { r: r, pin: pin };
+    if (state.map.getZoom() < 13) state.map.setView(latlng, 15);
+    renderCard(r, null, false);
+    $("card").classList.remove("hidden");
+    document.body.classList.add("card-open");
+    var nameInput = $("visitName");
+    if (nameInput) nameInput.focus();
   }
 
   // ------------------------------------------------------------ menu
@@ -706,6 +789,21 @@
       this.value = "";
       closeMenu();
     };
+    $("btnAdd").onclick = function (e) {
+      e.stopPropagation();
+      if (state.picking) stopPicking(); else startPicking();
+    };
+    $("btnPickCancel").onclick = stopPicking;
+    $("btnPickHere").onclick = function () {
+      if (!navigator.geolocation) { toast("Ten telefon nie podaje lokalizacji"); return; }
+      toast("Szukam, gdzie jesteś...");
+      navigator.geolocation.getCurrentPosition(function (pos) {
+        if (!state.picking) return;
+        placeDraft(L.latLng(pos.coords.latitude, pos.coords.longitude));
+      }, function () {
+        toast("Nie mogę ustalić lokalizacji. Dotknij mapy w miejscu restauracji.");
+      }, { enableHighAccuracy: true, timeout: 15000 });
+    };
     $("btnLocate").onclick = function () {
       state.map.locate({ setView: true, maxZoom: 11 });
     };
@@ -721,7 +819,7 @@
       if (li) focusOn(li.getAttribute("data-id"));
     });
     document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape") { closeCard(); closeMenu(); }
+      if (e.key === "Escape") { closeCard(); closeMenu(); stopPicking(); }
     });
   }
 

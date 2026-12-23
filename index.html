@@ -41,6 +41,14 @@
   <div class="map-tools">
     <button id="btnLocate" class="tool" title="Gdzie jestem">📍</button>
     <button id="btnMenu" class="tool" title="Menu">☰</button>
+    <button id="btnAdd" class="tool add" title="Dodaj własną restaurację" aria-label="Dodaj własną restaurację">+</button>
+  </div>
+  <div id="pickBar" class="pick-bar hidden">
+    <div class="pick-text">Dotknij mapy tam, gdzie jest restauracja</div>
+    <div class="pick-actions">
+      <button id="btnPickHere" class="btn">📍 Tu, gdzie jestem</button>
+      <button id="btnPickCancel" class="btn">Anuluj</button>
+    </div>
   </div>
   <div id="menu" class="menu hidden">
     <label class="menu-item"><input type="checkbox" id="chkClosed"> Pokaż zamknięte</label>
@@ -68,6 +76,7 @@
         <span><i class="dot-mini open"></i>do odwiedzenia</span>
         <span><i class="dot-mini visited"></i>odwiedzone</span>
         <span><i class="dot-mini visited x"></i>odwiedzone, już zamknięte</span>
+        <span><i class="dot-mini visited own"></i>dodane przez Ciebie</span>
       </div>
       <h2>Odwiedzone</h2>
       <ul id="visitedList" class="visited-list"></ul>

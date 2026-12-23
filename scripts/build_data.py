@@ -557,6 +557,16 @@ def score(place, names, town, strict_names=()):
     return best, (None if best else why)
 
 
+def names_cover(place, names):
+    """Czy wszystkie slowa charakterystyczne ktorejs nazwy sa w nazwie z Google."""
+    gw = core_name((place.get("displayName") or {}).get("text", "")).split()
+    for n in names:
+        ew = core_name(n).split()
+        if ew and gw and all(any(word_eq(e, g) for g in gw) for e in ew):
+            return True
+    return False
+
+
 def match(places_api, ep, override, fresh=False):
     names = [n for n in dict.fromkeys([ep["name"], ep["oldName"]]) if n]
     strict = {ep["oldName"]} if ep["name"] != ep["oldName"] else set()
@@ -573,8 +583,11 @@ def match(places_api, ep, override, fresh=False):
             if why:
                 misses.append(f"{why}: {(p.get('displayName') or {}).get('text', '')}, "
                               f"{p.get('formattedAddress', '')} [{p.get('id', '')}]")
-            if override.get("zapytanie") and q == override["zapytanie"] and i == 0:
-                s = max(s, 1.05)  # reczne zapytanie: pierwszy wynik traktujemy jako pewny
+            if (override.get("zapytanie") and q == override["zapytanie"] and i == 0
+                    and place_kind(p) and names_cover(p, names + [q.split(",")[0]])):
+                # reczne zapytanie (np. z adresem): pierwszy wynik jest pewny, o ile to lokal
+                # gastronomiczny o pasujacej nazwie (a nie np. sklep, ktory zajal ten adres)
+                s = max(s, 1.05)
             if s and p.get("businessStatus") == "OPERATIONAL":
                 s += 0.01  # przy remisie wolimy dzialajacy lokal (nowa nazwa)
             if s > best_s:

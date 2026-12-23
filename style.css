@@ -134,6 +134,7 @@ h1, h2, h3, h4 { font-family: var(--serif); font-weight: 700; letter-spacing: -.
   content: "♥"; position: absolute; inset: 0; display: grid; place-items: center;
   color: #fff; font-size: 9px; line-height: 1;
 }
+.dot.own { border-color: var(--gold); }
 .dot.closed { background: var(--closed); width: 14px; height: 14px; margin: 4px; border-width: 2px; }
 .dot.x::before, .dot.x::after,
 .dot-mini.x::before, .dot-mini.x::after {
@@ -155,6 +156,18 @@ h1, h2, h3, h4 { font-family: var(--serif); font-weight: 700; letter-spacing: -.
   transition: transform .1s;
 }
 .tool:active { transform: scale(.94); }
+.tool.add { background: var(--accent); color: #fff; font-size: 30px; font-weight: 700; line-height: 1; }
+/* tryb dodawania: pasek z podpowiedzia i celownik zamiast raczki */
+.pick-bar {
+  position: absolute; top: 14px; left: 50%; transform: translateX(-50%); z-index: 970;
+  background: var(--paper); border-radius: var(--radius); box-shadow: var(--shadow);
+  padding: 12px 14px; display: flex; flex-direction: column; gap: 10px; align-items: center;
+  max-width: calc(100% - 28px); animation: rise .25s ease both;
+}
+.pick-text { font-weight: 800; color: var(--accent); text-align: center; }
+.pick-actions { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
+body.picking .leaflet-container { cursor: crosshair; }
+.draft-pin { font-size: 34px; line-height: 1; filter: drop-shadow(0 2px 3px rgba(0,0,0,.35)); }
 .menu {
   position: absolute; top: 14px; left: 72px; z-index: 960; background: var(--paper); border-radius: var(--radius);
   box-shadow: var(--shadow); padding: 6px; min-width: 250px; display: flex; flex-direction: column;
@@ -210,6 +223,7 @@ h1, h2, h3, h4 { font-family: var(--serif); font-weight: 700; letter-spacing: -.
 .dot-mini.open { background: var(--open); }
 .dot-mini.visited { background: var(--visited); }
 .dot-mini.x::before, .dot-mini.x::after { height: 2px; }
+.dot-mini.own { box-shadow: 0 0 0 2px var(--gold), 0 1px 3px rgba(0,0,0,.3); }
 
 .visited-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
 .visited-list li {
@@ -347,6 +361,7 @@ h1, h2, h3, h4 { font-family: var(--serif); font-weight: 700; letter-spacing: -.
     animation: slideup .3s cubic-bezier(.2, .8, .2, 1) both;
   }
   .menu { left: 72px; right: 14px; min-width: 0; }
+  .pick-bar { left: 72px; right: 14px; transform: none; }
   .leaflet-bottom.leaflet-left { bottom: 68px; }
   .leaflet-bottom.leaflet-right { bottom: calc(60px + env(safe-area-inset-bottom)); }
   .toast { bottom: 84px; }

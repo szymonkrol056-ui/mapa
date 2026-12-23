@@ -2,7 +2,7 @@
 window.KR_CONFIG = {
   // Konta: login -> skrot PBKDF2 hasla. Ustawia je:  python scripts/konfiguruj.py
   users: {
-    "ania": "bd16c52a415b7b16e9d8700d35968eff62a4bf533830d5c955d5853120ed1a16"
+    "ania": "d882458ba863a5abb56f3e4f7ccf29e44b0f465a07dfbbca560e4001eedb51fa"
   },
 
   // Klucz Google do wizytowek na zywo (zdjecia, godziny na biezaco). Celowo PUSTY:

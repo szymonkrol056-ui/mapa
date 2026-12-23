@@ -6,7 +6,11 @@ telefon, link do opinii i nawigacji). Restaurację można ocenić gwiazdkami, wt
 na listę "Odwiedzone", a kropka zmienia kolor. Jeśli odwiedzona restauracja się zamknie,
 kropka zostaje zielona, ale dostaje X.
 
-Oceny zapisują się tylko na telefonie mamy (localStorage). Nic nie leci na serwer.
+Przycisk **+** (zielony, pod menu) dodaje własną restaurację, której nie ma na mapie: dotyk mapy
+albo "Tu, gdzie jestem", nazwa, miejscowość i od razu ocena. Własne mają złotą obwódkę, nie liczą się
+do postępu "X z Y" i zapisują się razem z ocenami (telefon, chmura, kopia zapasowa).
+
+Oceny zapisują się na telefonie mamy (localStorage) i w prywatnej kopii w chmurze (krok 3).
 
 ## Jak to działa
 
