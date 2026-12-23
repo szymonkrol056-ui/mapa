@@ -18,9 +18,6 @@ window.KR_CONFIG = {
   dailyCards: 30,
   dailyPhotos: 30,
 
-  // Jak strona zwraca sie do mamy (powitanie po zalogowaniu)
-  greetName: "Mamo",
-
   // Dedykacja na ekranie logowania. Napisz tu cos od siebie.
   dedication: "Wszystkiego najlepszego i wszystkiego smacznego",
 

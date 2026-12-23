@@ -877,7 +877,7 @@
       console.warn("Synchronizacja:", err);
       if (err && (err.status === 401 || err.status === 403 || err.status === 404)) {
         setSyncInfo("Kopia w chmurze nie działa (klucz wygasł?). Oceny są bezpieczne na telefonie.");
-        if (!runSync._warned) { runSync._warned = true; toast("Kopia w chmurze nie działa, daj znać synowi"); }
+        if (!runSync._warned) { runSync._warned = true; toast("Kopia w chmurze chwilowo nie działa, oceny są bezpieczne na telefonie"); }
       } else {
         setSyncInfo("Brak internetu, kopia w chmurze zapisze się później");
       }
@@ -888,14 +888,6 @@
   }
 
   // ------------------------------------------------------------ start
-  function greeting() {
-    var h = new Date().getHours();
-    var who = CFG.greetName ? ", " + CFG.greetName : "";
-    if (h < 5 || h >= 19) return "Dobry wieczór" + who + "!";
-    if (h < 11) return "Dzień dobry" + who + "!";
-    return "Cześć" + who + "!";
-  }
-
   function startApp(justLoggedIn) {
     $("app").classList.remove("hidden");
     state.visits = lsGet(LS_VISITS, {}) || {};
@@ -908,7 +900,6 @@
       initMap(); initMenu(); initSearch();
       window.addEventListener("online", function () { scheduleSync(0); });
     }
-    if (justLoggedIn) toast(greeting() + " Smacznych podróży 🍽️");
 
     loadData().then(function (data) {
       state.data = data;
