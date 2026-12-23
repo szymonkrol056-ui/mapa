@@ -282,6 +282,8 @@ class HelpersTest(unittest.TestCase):
         self.assertEqual(bd.match(Api([good]), ep, {"zapytanie": q})[0]["id"], "ok")
         self.assertIsNone(bd.match(Api([shop]), ep, {"zapytanie": q})[0])   # nie gastronomia
         self.assertIsNone(bd.match(Api([other]), ep, {"zapytanie": q})[0])  # inna nazwa
+        flats = place("flats", "Leśna Biesiada Residence", "plac Zabłockiego 5, 66-460 Witnica", types=("lodging",))
+        self.assertIsNone(bd.match(Api([flats]), ep, {"zapytanie": q})[0])  # apartamenty, nie restauracja
 
     def test_rich_fields(self):
         p = copy.deepcopy(RICH)

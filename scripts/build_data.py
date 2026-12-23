@@ -584,7 +584,7 @@ def match(places_api, ep, override, fresh=False):
                 misses.append(f"{why}: {(p.get('displayName') or {}).get('text', '')}, "
                               f"{p.get('formattedAddress', '')} [{p.get('id', '')}]")
             if (override.get("zapytanie") and q == override["zapytanie"] and i == 0
-                    and place_kind(p) and names_cover(p, names + [q.split(",")[0]])):
+                    and place_kind(p) == "food" and names_cover(p, names + [q.split(",")[0]])):
                 # reczne zapytanie (np. z adresem): pierwszy wynik jest pewny, o ile to lokal
                 # gastronomiczny o pasujacej nazwie (a nie np. sklep, ktory zajal ten adres)
                 s = max(s, 1.05)

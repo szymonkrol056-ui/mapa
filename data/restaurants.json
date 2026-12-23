@@ -2,8 +2,8 @@
  "generated": "2026-12-23T11:29:21+00:00",
  "demo": false,
  "counts": {
-  "UNKNOWN": 172,
-  "OPEN": 183,
+  "UNKNOWN": 173,
+  "OPEN": 182,
   "TEMP_CLOSED": 6,
   "CLOSED": 83
  },
@@ -11145,37 +11145,7 @@
    "town": "Sosnowiec",
    "airdate": "2021-12-02",
    "result": "Udana",
-   "placeId": "ChIJ-0IlF5PaFkcRcOIIZe5Zffs",
-   "lat": 50.286218,
-   "lng": 19.149873,
-   "address": "Gabriela Narutowicza 59, 41-200 Sosnowiec",
-   "googleName": "Okrąglak Residence Sosnowiec",
-   "googleUrl": "https://maps.google.com/?cid=18121739356040913520&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "status": "OPEN",
-   "hours": [
-    "poniedziałek: Czynne całą dobę",
-    "wtorek: Czynne całą dobę",
-    "środa: Czynne całą dobę",
-    "czwartek: Czynne całą dobę",
-    "piątek: Czynne całą dobę",
-    "sobota: Czynne całą dobę",
-    "niedziela: 00:01–00:00"
-   ],
-   "periods": [
-    [
-     0,
-     0,
-     1,
-     0,
-     0,
-     0
-    ]
-   ],
-   "rating": 3.5,
-   "ratings": 531,
-   "phone": "32 263 20 18",
-   "web": "http://www.bizmir.pl/",
-   "infoDate": "2026-12-23"
+   "status": "UNKNOWN"
   },
   {
    "id": "ep-316",

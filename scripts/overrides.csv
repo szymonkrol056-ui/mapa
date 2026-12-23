@@ -67,11 +67,13 @@ ep-128,"Pyza Śląska, Długa 46a, Dąbrowa Górnicza",,,
 # ep-348 Je je jelen -> Lesna Biesiada, ci sami wlasciciele (gazetalubuska.pl)
 ep-348,"Leśna Biesiada, plac Zabłockiego 5, Witnica",,,
 ep-370,"Karczma u Ceprów, Indiry Gandhi 11, Warszawa",,,
+# ep-419: Google podaje Oliwe Sprawiedliwa w Wieleniu (nazwa z programu, wiec pewnie przeprowadzka)
 ep-419,"Trattoria Oliwa Sprawiedliwa, Kazimierza Wielkiego 2a, Wschowa",,,
 ep-358,"Gospoda Lasowiackie Serce, Mickiewicza 290, Przędzel",,,
 ep-343,"Bar Sztuka na Raz, Warszawska 32, Kępno",,,
 ep-327,"Bistro Prosta Kuchnia, Szpitalna 8, Czeladź",,,
-ep-315,"Dobrze na Okrągło, Narutowicza 59, Sosnowiec",,,
+# ep-315: pod adresem jest teraz Okraglak Residence (apartamenty), restauracji nie ma
+ep-315,,UNKNOWN,,
 ep-312,"Pełen Rondel, 11 Listopada 48, Grodzisk Mazowiecki",,,
 ep-299,"Bistro Niezłe Kino, aleja Zwycięstwa 238, Gdynia",,,
 ep-279,"Gospoda Zdolne Łapy, Łapy",,,
