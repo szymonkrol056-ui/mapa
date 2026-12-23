@@ -51,9 +51,6 @@ NIE ZNALEZIONO  ep-41      Braterska (Braterska), Tarnów
     inne miasto: Restauracja Braterska Robert Mościcki, Ostrołęcka 3 d, 06-231 Młynarze [ChIJUVDBsmFnHkcR36FH_gMd4II]
 NIE ZNALEZIONO  ep-43      Stara Kuźnia (Stara Kuźnia), Magnuszew
 NIE ZNALEZIONO  ep-49      Kapitan Kuk (Kapitan Nemo), Skarbimierz-Osiedle
-NIE ZNALEZIONO  ep-52      Syrenka Ustecka (Syrenka), Ustka
-  odrzucone kandydatury dla ep-52:
-    nie gastronomia: Syrenka Ustecka, 76-274 Ustka [ChIJlQSaepo-_kYRb7lYuwV-UT0]
 NIE ZNALEZIONO  ep-53      Pyszny Browar (Enigma), Radom
   odrzucone kandydatury dla ep-53:
     stara nazwa, niepewne: "Enigma" S.C. Agencja Ochrony, Warszawska 17, 26-600 Radom [ChIJd2BkcNVYGEcRwEvuIVEeuCM]
@@ -98,9 +95,6 @@ NIE ZNALEZIONO  ep-96      Spichlerz (Euforia), Ciągowice
     inne miasto: Restauracja Spichlerz, Kazimierza Wielkiego 2, 42-256 Olsztyn [ChIJlzJjO3ZKF0cRDNiQoUBXR4E]
     inne miasto: Spichlerz Gliwice, Wiejska 16B, 44-121 Gliwice [ChIJdzghoVw7EUcRcEnCQdn87pM]
     inne miasto: Spichlerz Pyszności, Sulińskiego 13D, 43-608 Jaworzno [ChIJ3Uyq-4fDFkcRIs7AtRbqex0]
-NIE ZNALEZIONO  ep-100     Beka (Paradis), Puck
-  odrzucone kandydatury dla ep-100:
-    inne miasto: Beka, Beka [ChIJlTKIeSSv_UYRcHwBHh4yknY]
 NIE ZNALEZIONO  ep-101     Modra Pyza (Feniks), Kobiór
   odrzucone kandydatury dla ep-101:
     stara nazwa, niepewne: Feniks organizacja imprez okolicznościowych, Krauzego 1, 41-603 Świętochłowice [ChIJb79z123NFkcRKsQ2xVS42XM]
@@ -201,9 +195,6 @@ NIE ZNALEZIONO  ep-189     Francuska Bajadera (Lawendowy Dom), Czeladź
 NIE ZNALEZIONO  ep-190     La Casa Del Polacco (Solare), Biała Podlaska
   odrzucone kandydatury dla ep-190:
     stara nazwa, niepewne: Solare Energy, aleja Dębowa 21/3, 53-121 Wrocław [ChIJu18IfOjDD0cRrEtTqzwwyLI]
-NIE ZNALEZIONO  ep-191     Biała Choina (Zajazd w Strażnicy), Ujsoły
-  odrzucone kandydatury dla ep-191:
-    stara nazwa, niepewne: Zajazd w Strażnicy, Księdza Piotrowskiego 28, 34-371 Ujsoły [ChIJZ9Sprei6FkcR73UV7VcnhJA]
 NIE ZNALEZIONO  ep-192     Wałkowane (Szafran), Łódź
 NIE ZNALEZIONO  ep-193     Miedziana (Rodzinna), Lubin
   odrzucone kandydatury dla ep-193:
@@ -332,9 +323,6 @@ NIE ZNALEZIONO  ep-312     Pełen Rondel (Orient X-Press), Grodzisk Mazowiecki
 NIE ZNALEZIONO  ep-313     Agata (Agata), Gorzów Wielkopolski
   odrzucone kandydatury dla ep-313:
     nie gastronomia: Salon Agata (Agata Meble), Myśliborska 35, 66-400 Gorzów Wielkopolski [ChIJnXEMyxQfB0cR3g5YF--wNGw]
-NIE ZNALEZIONO  ep-315     Dobrze na Okrągło (Okrąglak), Sosnowiec
-  odrzucone kandydatury dla ep-315:
-    stara nazwa, niepewne: Okrąglak Residence Sosnowiec, Gabriela Narutowicza 59, 41-200 Sosnowiec [ChIJ-0IlF5PaFkcRcOIIZe5Zffs]
 NIE ZNALEZIONO  ep-321     Rumiane Bistro (Calabria), Olsztyn
 NIE ZNALEZIONO  ep-327     Prosta Kuchnia (Dobre Jadło), Czeladź
 NIE ZNALEZIONO  ep-328     Queens Street Bar (American Dream), Wrocław
@@ -351,12 +339,6 @@ NIE ZNALEZIONO  ep-343     Sztuka na Raz (Kulinarna Warszawka), Kępno
 NIE ZNALEZIONO  ep-344     Voila Avignon (Voila), Kraków
 NIE ZNALEZIONO  ep-345     Kolorowe Wazy (Czterech Pancernych), Biedrusko
 NIE ZNALEZIONO  ep-347     Margaret (Margaret), Wrocław
-NIE ZNALEZIONO  ep-348     Je je jeleń (Witnica), Witnica
-  odrzucone kandydatury dla ep-348:
-    stara nazwa, niepewne: Witnica, Witnica [ChIJre5uCXARB0cRdpatNlg0Jwo]
-NIE ZNALEZIONO  ep-350     Alexandria (Alexandria), Grodzisk Wielkopolski
-  odrzucone kandydatury dla ep-350:
-    inne miasto: Restauracja Alexandria „podróż od ❤️ do ❤️”, Poznańska 8, 64-200 Wolsztyn [ChIJe9O2ltTNBUcRZpA2smFcduQ]
 NIE ZNALEZIONO  ep-351     U Tasi Terleckiej (Incognito), Trzciel
   odrzucone kandydatury dla ep-351:
     inne miasto: Incognito, Kościuszki 4, 98-200 Sieradz [ChIJKyxjcKNfGkcRYW-9YZEahfw]
@@ -380,18 +362,12 @@ NIE ZNALEZIONO  ep-395     Gęsiarka (Nasze Smaki), Koronowo
   odrzucone kandydatury dla ep-395:
     inne miasto: Restauracja Nasze Smaki, Pyrzycka 15C, 70-892 Szczecin [ChIJJRMh4E-vAEcRj9UKRk23AdI]
 NIE ZNALEZIONO  ep-397     Maleńka Kapadocja (Worek Mąki), Gdynia
-NIE ZNALEZIONO  ep-419     Oliwa Sprawiedliwa (La Trattoria Familia), Wschowa
-  odrzucone kandydatury dla ep-419:
-    inne miasto: OLIWA SPRAWIEDLIWA Wieleń, Wczasowa 59, 64-234 Wieleń Zaobrzański [ChIJaczaSwDDBUcRJHNOx_SvyF8]
 NIE ZNALEZIONO  ep-422     Czy Kasze? (Chill), Łódź
   odrzucone kandydatury dla ep-422:
     stara nazwa, niepewne: NITKA Pasta - Wine & Chill, Piotrkowska 56, 90-105 Łódź [ChIJz9KJOLbLG0cRdd2alC4CyQ0]
     stara nazwa, niepewne: Chill Massage Paweł Rembertowski, Pryncypalna 81, 93-379 Łódź [ChIJgwiJaDE1GkcRyAz4Y3Gl2cM]
     stara nazwa, niepewne: Chill & Dive 5 Star IDC Center – Kursy nurkowania, 6 Sierpnia 74, 90-646 Łódź [ChIJRa-No541GkcR6XuIZGOh8oQ]
     stara nazwa, niepewne: Chill in Łódź - Modern Studio with AC Private Sleeping Area - One-Bedroom Apartment with Balcony, 90-316 Łódź, Polska [ChIJH_fIiM00GkcREwHE5M7qrFM]
-NIE ZNALEZIONO  ep-434     Tawerna spod znaku Ryby (Deptak), Wejherowo
-  odrzucone kandydatury dla ep-434:
-    inne miasto: Tawerna spod znaku Ryby, Gdańska 42, 84-240 Reda [ChIJQ1auBQe7_UYRatRszIae3N0]
 
 Dopasowania z niska zgodnoscia nazw (moze to byc inny lokal w tym samym miescie).
 Zle trafienie popraw w overrides.csv (zapytanie z adresem albo status CLOSED).

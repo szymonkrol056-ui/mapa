@@ -25327,25 +25327,25 @@
   ]
  },
  "Il Pino Sosnowiec": {
-  "t": "2026-12-03",
+  "t": "2026-12-23",
   "p": [
    {
     "id": "ChIJW6KL9AvQFkcRhkoNRrThoc8",
     "types": [
      "restaurant",
-     "polish_restaurant",
-     "vegetarian_restaurant",
-     "mediterranean_restaurant",
      "ice_cream_shop",
-     "dessert_shop",
-     "italian_restaurant",
-     "liquor_store",
      "wine_bar",
+     "mediterranean_restaurant",
+     "polish_restaurant",
+     "italian_restaurant",
+     "bar",
+     "european_restaurant",
+     "vegetarian_restaurant",
+     "dessert_shop",
      "confectionery",
      "food_store",
-     "european_restaurant",
-     "bar",
      "food",
+     "liquor_store",
      "point_of_interest",
      "store",
      "establishment"
@@ -25356,7 +25356,7 @@
      "longitude": 19.1089087
     },
     "googleMapsUri": "https://maps.google.com/?cid=14961487601487137414&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "businessStatus": "OPERATIONAL",
+    "businessStatus": "CLOSED_PERMANENTLY",
     "displayName": {
      "text": "IL PINO Pizza & Wino",
      "languageCode": "pl"
@@ -33386,7 +33386,7 @@
   ]
  },
  "Wisła Mon Amour Wisła": {
-  "t": "2026-12-03",
+  "t": "2026-12-23",
   "p": [
    {
     "id": "ChIJnxQ_ezoZFEcRy3HfGO-Wz0o",
@@ -33395,9 +33395,9 @@
      "coffee_shop",
      "cafe",
      "food_store",
+     "store",
      "food",
      "point_of_interest",
-     "store",
      "establishment"
     ],
     "formattedAddress": "Plac Bogumiła Hoffa 3a, 43-460 Wisła",
@@ -33406,7 +33406,7 @@
      "longitude": 18.860511
     },
     "googleMapsUri": "https://maps.google.com/?cid=5390693232644420043&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "businessStatus": "OPERATIONAL",
+    "businessStatus": "CLOSED_PERMANENTLY",
     "displayName": {
      "text": "Restauracja Wisła MON AMOUR",
      "languageCode": "pl"
@@ -34780,6 +34780,858 @@
     "googleMapsUri": "https://maps.google.com/?cid=13596013640891397354&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "displayName": {
      "text": "Przędzel",
+     "languageCode": "pl"
+    }
+   }
+  ]
+ },
+ "Restauracja Syrenka, Marynarki Polskiej 33A, Ustka": {
+  "t": "2026-12-23",
+  "p": [
+   {
+    "id": "ChIJQfoGrYQ-_kYRwteTxB0H9TU",
+    "types": [
+     "polish_restaurant",
+     "european_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "Marynarki Polskiej 32, 76-270 Ustka",
+    "location": {
+     "latitude": 54.584615,
+     "longitude": 16.8553844
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=3888021677737760706&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "CLOSED_PERMANENTLY",
+    "displayName": {
+     "text": "Restauracja Syrenka",
+     "languageCode": "pl"
+    }
+   }
+  ]
+ },
+ "Restauracja Kurnik, Garncarska 19, Słupsk": {
+  "t": "2026-12-23",
+  "p": [
+   {
+    "id": "ChIJQ269ZZ8Q_kYRgrFeuT1Izgw",
+    "types": [
+     "gas_station",
+     "grocery_store",
+     "food_store",
+     "store",
+     "service",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "Garncarska 19, 76-200 Słupsk",
+    "location": {
+     "latitude": 54.465444399999996,
+     "longitude": 17.0407628
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=922754403597726082&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "Stacja Paliw ORLEN",
+     "languageCode": "pl"
+    }
+   }
+  ]
+ },
+ "Restauracja Beka, Kasztanowa 3, Puck": {
+  "t": "2026-12-23",
+  "p": [
+   {
+    "id": "ChIJe76Ojiey_UYR7lgJYXjKL2A",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "Kasztanowa 5, 84-100 Puck",
+    "location": {
+     "latitude": 54.7107798,
+     "longitude": 18.393449
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=6930980969919371502&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "Beka Restaurant",
+     "languageCode": "pl"
+    }
+   }
+  ]
+ },
+ "Pyza Śląska, Długa 46a, Dąbrowa Górnicza": {
+  "t": "2026-12-23",
+  "p": [
+   {
+    "id": "ChIJnxxaB9HbFkcRdMgeUW6E4OE",
+    "types": [
+     "subpremise",
+     "street_address"
+    ],
+    "formattedAddress": "Długa 46a, 41-300 Dąbrowa Górnicza",
+    "location": {
+     "latitude": 50.3234096,
+     "longitude": 19.22119
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=16276154662659213428&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "displayName": {
+     "text": "Długa 46a"
+    }
+   }
+  ]
+ },
+ "Wyszynk z Szynką Kielce": {
+  "t": "2026-12-23",
+  "p": [
+   {
+    "id": "ChIJW_sUMxwnGEcRk5Sm-b6GDWs",
+    "types": [
+     "sushi_restaurant",
+     "meal_takeaway",
+     "japanese_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "Bartosza Głowackiego 1, 25-368 Kielce",
+    "location": {
+     "latitude": 50.8672569,
+     "longitude": 20.6350577
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=7713969891545879699&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "NOVA SUSHI Kielce",
+     "languageCode": "pl"
+    }
+   }
+  ]
+ },
+ "Alladin's Wrocław": {
+  "t": "2026-12-23",
+  "p": [
+   {
+    "id": "ChIJIyT3ew3DD0cR-2gTulicSQY",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "Ofiar Oświęcimskich 17, 50-438 Wrocław",
+    "location": {
+     "latitude": 51.108474,
+     "longitude": 17.031596999999998
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=453065142420334843&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "LAYALI ALSZAM Restauracja",
+     "languageCode": "en"
+    }
+   }
+  ]
+ },
+ "Bistro W Kapuście, plac Narutowicza 1, Płock": {
+  "t": "2026-12-23",
+  "p": [
+   {
+    "id": "ChIJC3NkBb1xHEcRHca3z0oeRVY",
+    "types": [
+     "vegetarian_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "Plac Gabriela Narutowicza 1, 09-402 Płock",
+    "location": {
+     "latitude": 52.5432711,
+     "longitude": 19.68873
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=6216408167316178461&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "Krzaki vege street food",
+     "languageCode": "pl"
+    }
+   },
+   {
+    "id": "ChIJT7avAGh7HEcRxMJuFxbP8AM",
+    "types": [
+     "bistro",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "Medyczna 19, 09-400 Płock",
+    "location": {
+     "latitude": 52.5569904,
+     "longitude": 19.655001
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=283954470313706180&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "Poniatowscy",
+     "languageCode": "pl"
+    }
+   },
+   {
+    "id": "ChIJC7pApHp6HEcR9-flEyu85DE",
+    "types": [
+     "bistro",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "Miodowa 3, 09-400 Płock",
+    "location": {
+     "latitude": 52.5544064,
+     "longitude": 19.680076
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=3595205295751948279&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "Bistro w Peweksie",
+     "languageCode": "pl"
+    }
+   }
+  ]
+ },
+ "Bistro Prosto z Targu, Rynek 8, Człuchów": {
+  "t": "2026-12-23",
+  "p": [
+   {
+    "id": "ChIJh-D7YRA3AkcRwdggiy00i04",
+    "types": [
+     "bistro",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "Rynek 8, 77-300 Człuchów",
+    "location": {
+     "latitude": 53.664676,
+     "longitude": 17.359038899999998
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=5659674726933518529&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "Burger i Schabowy",
+     "languageCode": "pl"
+    }
+   },
+   {
+    "id": "ChIJQUivAAAvGUcRbM4nHtGza60",
+    "types": [
+     "bistro",
+     "hamburger_restaurant",
+     "pizza_restaurant",
+     "breakfast_restaurant",
+     "american_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "Zielonej Łąki 1A, 05-500 Wólka Kozodawska",
+    "location": {
+     "latitude": 52.0396706,
+     "longitude": 21.0087649
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=12496279301805035116&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "Bistro? Prosto!",
+     "languageCode": "pl"
+    }
+   },
+   {
+    "id": "ChIJYdZrL2c3AkcRujvcGtwK45U",
+    "types": [
+     "polish_restaurant",
+     "european_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "al. Wiosenna 27, 77-300 Człuchów",
+    "location": {
+     "latitude": 53.6632813,
+     "longitude": 17.3457595
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=10800488271824305082&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "\"Nie samym chlebem...\" Bar & Catering",
+     "languageCode": "pl"
+    }
+   },
+   {
+    "id": "ChIJNzkBGBE3AkcRiAuQVTltRtw",
+    "types": [
+     "polish_restaurant",
+     "european_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "Królewska 1, 77-300 Człuchów",
+    "location": {
+     "latitude": 53.6671297,
+     "longitude": 17.3595142
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=15872494029729958792&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "Restauracja 777",
+     "languageCode": "pl"
+    }
+   },
+   {
+    "id": "ChIJua5IFUc3AkcRi4uawqbQ6WU",
+    "types": [
+     "kebab_shop",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "Traugutta 9B, 77-300 Człuchów",
+    "location": {
+     "latitude": 53.663411599999996,
+     "longitude": 17.349215100000002
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=7343630082052361099&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "Pieczony Ptak",
+     "languageCode": "pl"
+    }
+   }
+  ]
+ },
+ "Gospoda Zdolne Łapy, Łapy": {
+  "t": "2026-12-23",
+  "p": [
+   {
+    "id": "ChIJodd3CwjyH0cRD_i6AjeHnK0",
+    "types": [
+     "polish_restaurant",
+     "european_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "Żwirki i Wigury 25, 18-100 Łapy",
+    "location": {
+     "latitude": 52.9837038,
+     "longitude": 22.896369999999997
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=12510022535267153935&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "CLOSED_PERMANENTLY",
+    "displayName": {
+     "text": "Bistro",
+     "languageCode": "pl"
+    }
+   }
+  ]
+ },
+ "Bistro Niezłe Kino, aleja Zwycięstwa 238, Gdynia": {
+  "t": "2026-12-23",
+  "p": [
+   {
+    "id": "ChIJY1CDIcKg_UYR_V2bQuobtKo",
+    "types": [
+     "asian_restaurant",
+     "noodle_shop",
+     "catering_service",
+     "beer_garden",
+     "food_delivery",
+     "seafood_restaurant",
+     "bar",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "service",
+     "establishment"
+    ],
+    "formattedAddress": "Aleja Zwycięstwa 238, 81-540 Gdynia",
+    "location": {
+     "latitude": 54.4781188,
+     "longitude": 18.552529399999997
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=12300487175209442813&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "CLOSED_PERMANENTLY",
+    "displayName": {
+     "text": "Wok House",
+     "languageCode": "pl"
+    }
+   }
+  ]
+ },
+ "Pełen Rondel, 11 Listopada 48, Grodzisk Mazowiecki": {
+  "t": "2026-12-23",
+  "p": [
+   {
+    "id": "ChIJZ0p3eX5JGUcRCvEv6ITZQIw",
+    "types": [
+     "bistro",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "11 Listopada 48, 05-825 Grodzisk Mazowiecki",
+    "location": {
+     "latitude": 52.1092923,
+     "longitude": 20.6219927
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=10106316728673759498&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "CLOSED_PERMANENTLY",
+    "displayName": {
+     "text": "Bistro na Deptaku",
+     "languageCode": "en"
+    }
+   }
+  ]
+ },
+ "Dobrze na Okrągło, Narutowicza 59, Sosnowiec": {
+  "t": "2026-12-23",
+  "p": [
+   {
+    "id": "ChIJ-0IlF5PaFkcRcOIIZe5Zffs",
+    "types": [
+     "hotel",
+     "motel",
+     "bed_and_breakfast",
+     "event_venue",
+     "restaurant",
+     "food",
+     "lodging",
+     "point_of_interest",
+     "service",
+     "establishment"
+    ],
+    "formattedAddress": "Gabriela Narutowicza 59, 41-200 Sosnowiec",
+    "location": {
+     "latitude": 50.286218399999996,
+     "longitude": 19.1498731
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=18121739356040913520&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "Okrąglak Residence Sosnowiec",
+     "languageCode": "pl"
+    }
+   }
+  ]
+ },
+ "Bistro Prosta Kuchnia, Szpitalna 8, Czeladź": {
+  "t": "2026-12-23",
+  "p": [
+   {
+    "id": "ChIJcTqpYGDQFkcRZ6F9VYfHeGk",
+    "types": [
+     "route"
+    ],
+    "formattedAddress": "Prosta, 41-253 Czeladź",
+    "location": {
+     "latitude": 50.3063324,
+     "longitude": 19.1034771
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=7600043755256521063&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "displayName": {
+     "text": "Prosta",
+     "languageCode": "pl"
+    }
+   },
+   {
+    "id": "ChIJe1yMdwTRFkcRM4VFqw-K60Y",
+    "types": [
+     "premise",
+     "street_address"
+    ],
+    "formattedAddress": "Szpitalna 8, 41-250 Czeladź",
+    "location": {
+     "latitude": 50.321374999999996,
+     "longitude": 19.0717505
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=5110330002084562227&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "displayName": {
+     "text": "Szpitalna 8"
+    }
+   }
+  ]
+ },
+ "Bar Sztuka na Raz, Warszawska 32, Kępno": {
+  "t": "2026-12-23",
+  "p": [
+   {
+    "id": "ChIJv7U81JrDD0cRaW50gChnzUQ",
+    "types": [
+     "cocktail_bar",
+     "art_gallery",
+     "cafe",
+     "bar",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "Łaciarska 4, 50-104 Wrocław",
+    "location": {
+     "latitude": 51.1082816,
+     "longitude": 17.0352063
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=4957732188456250985&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "Sztuka na Miejscu",
+     "languageCode": "pl"
+    }
+   },
+   {
+    "id": "ChIJxa-h7iueGkcRmqlxVBoTHC8",
+    "types": [
+     "restaurant",
+     "lounge_bar",
+     "night_club",
+     "bar",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "Świba 113, 63-600 Kępno",
+    "location": {
+     "latitude": 51.2969168,
+     "longitude": 18.093253999999998
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=3394609222937323930&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "Bar „Świba”",
+     "languageCode": "pl"
+    }
+   },
+   {
+    "id": "ChIJyZoK1c8KEEcRUmLtrcpS8Xs",
+    "types": [
+     "brewpub",
+     "pub",
+     "bar",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "Mickiewicza 1, 63-600 Kępno",
+    "location": {
+     "latitude": 51.2779666,
+     "longitude": 17.9859321
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=8931010566507291218&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "Pub Gramophone",
+     "languageCode": "en"
+    }
+   },
+   {
+    "id": "ChIJo26w2JkLEEcRbf6hsXHP7Sk",
+    "types": [
+     "bar",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "Broniewskiego 4, 63-600 Kępno",
+    "location": {
+     "latitude": 51.2814566,
+     "longitude": 17.9847747
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=3021299012253908589&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "Kurka",
+     "languageCode": "pl"
+    }
+   },
+   {
+    "id": "ChIJTyikrNoKEEcR7RKETjn4ujs",
+    "types": [
+     "bar",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "Osiedle 700-lecia 10, 63-600 Kępno",
+    "location": {
+     "latitude": 51.278453,
+     "longitude": 17.9819329
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=4304025318920033005&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "Eden. Bar. Jański M., Mikoś G.",
+     "languageCode": "pl"
+    }
+   }
+  ]
+ },
+ "Leśna Biesiada, plac Zabłockiego 5, Witnica": {
+  "t": "2026-12-23",
+  "p": [
+   {
+    "id": "ChIJ7a4sHBURB0cRW5KH7NoeqX0",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "plac Andrzeja Zabłockiego 5, 66-460 Witnica",
+    "location": {
+     "latitude": 52.6732637,
+     "longitude": 14.897267199999998
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=9054802451425104475&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "Leśna Biesiada",
+     "languageCode": "pl"
+    }
+   }
+  ]
+ },
+ "Gospoda Lasowiackie Serce, Mickiewicza 290, Przędzel": {
+  "t": "2026-12-23",
+  "p": [
+   {
+    "id": "ChIJ3S4t9HrVPEcRrcnhd7zB2TI",
+    "types": [
+     "italian_restaurant",
+     "european_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "Mickiewicza 290, 37-420 Przędzel",
+    "location": {
+     "latitude": 50.4947666,
+     "longitude": 22.203311799999998
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=3664172787051907501&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "Gospoda Drewnem Palone",
+     "languageCode": "pl"
+    }
+   }
+  ]
+ },
+ "Karczma u Ceprów, Indiry Gandhi 11, Warszawa": {
+  "t": "2026-12-23",
+  "p": [
+   {
+    "id": "ChIJ9QdLgoEyGUcRIBwvSRWvkIQ",
+    "types": [
+     "premise",
+     "street_address"
+    ],
+    "formattedAddress": "Indiry Gandhi 11, 02-777 Warszawa",
+    "location": {
+     "latitude": 52.1478903,
+     "longitude": 21.043086199999998
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=9552327315609820192&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "displayName": {
+     "text": "Indiry Gandhi 11"
+    }
+   }
+  ]
+ },
+ "Maleńka Kapadocja Gdynia": {
+  "t": "2026-12-23",
+  "p": [
+   {
+    "id": "ChIJpb4YtTGn_UYR-862kad-kVo",
+    "types": [
+     "pizza_restaurant",
+     "pizza_delivery",
+     "meal_takeaway",
+     "italian_restaurant",
+     "meal_delivery",
+     "food_delivery",
+     "european_restaurant",
+     "cafeteria",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "Świętojańska 65, 81-391 Gdynia",
+    "location": {
+     "latitude": 54.5138463,
+     "longitude": 18.540413000000004
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=6526136593205874427&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "Mąka i Kawa",
+     "languageCode": "pl"
+    }
+   },
+   {
+    "id": "ChIJ0_dJYu6g_UYRCD9I-I0NOOo",
+    "types": [
+     "pizza_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "Olgierda 77, 81-531 Gdynia",
+    "location": {
+     "latitude": 54.4771165,
+     "longitude": 18.5196977
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=16877254506977967880&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "Sole Sicilia",
+     "languageCode": "pl"
+    }
+   }
+  ]
+ },
+ "Trattoria Oliwa Sprawiedliwa, Kazimierza Wielkiego 2a, Wschowa": {
+  "t": "2026-12-23",
+  "p": [
+   {
+    "id": "ChIJaczaSwDDBUcRJHNOx_SvyF8",
+    "types": [
+     "italian_restaurant",
+     "bar",
+     "european_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "Wczasowa 59, 64-234 Wieleń Zaobrzański",
+    "location": {
+     "latitude": 51.954473,
+     "longitude": 16.196528999999998
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=6901959894795973412&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "OLIWA SPRAWIEDLIWA Wieleń",
+     "languageCode": "de"
+    }
+   },
+   {
+    "id": "ChIJV1V88VyTBUcRYxXquCEM2zg",
+    "types": [
+     "polish_restaurant",
+     "bar",
+     "european_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "Henryka Wieniawskiego, 67-400 Wschowa",
+    "location": {
+     "latitude": 51.8073361,
+     "longitude": 16.3281197
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=4096881624999400803&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "U Lipowego Restaurant&Bar Wschowa",
+     "languageCode": "pl"
+    }
+   },
+   {
+    "id": "ChIJz7Ppr6LDD0cRe-vu8A7bF3w",
+    "types": [
+     "italian_restaurant",
+     "pizza_restaurant",
+     "european_restaurant",
+     "food_store",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "store",
+     "establishment"
+    ],
+    "formattedAddress": "Oławska 27/29, 50-123 Wrocław",
+    "location": {
+     "latitude": 51.1081723,
+     "longitude": 17.0365246
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=8941856442385623931&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "Oliwa i Ogień Oławska",
+     "languageCode": "pl"
+    }
+   },
+   {
+    "id": "ChIJQYFvDQCTBUcRytoGVQwd0_E",
+    "types": [
+     "pizza_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "Ratuszowa 8, 67-400 Wschowa",
+    "location": {
+     "latitude": 51.803028499999996,
+     "longitude": 16.3171127
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=17425303322029906634&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "Affamato Wschowa",
+     "languageCode": "pl"
+    }
+   },
+   {
+    "id": "ChIJ4Q0JyWmTBUcRoVpVOGG4myE",
+    "types": [
+     "polish_restaurant",
+     "eastern_european_restaurant",
+     "european_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "formattedAddress": "Niepodległości 45, 67-400 Wschowa",
+    "location": {
+     "latitude": 51.807534,
+     "longitude": 16.3150618
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=2421731952338229921&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+     "text": "Restauracja Wschowianka Anna Szymańska",
      "languageCode": "pl"
     }
    }
