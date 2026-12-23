@@ -29,8 +29,8 @@ window.KR_CONFIG = {
   sync: {
     repo: "szymonkrol056-ui/mapa-dane",
     path: "oceny.json",
-    iv: "TqYsDDVkYyonh2M9",
-    data: "ji5JHGVKcwdE5DCr/4H8lh2XWE+V+dm+Jrwl4v8c3FaqCmtkIqkR3gJMs1Cfwfrqf6It26KWOA0+l8I0NQKqZZmvJh+PT+yZvNESNoJ2u77pcsMmh4HJ6+VzrfFqQtUQP4bYQ15KMXV/YeRBIQ=="
+    iv: "Ogv2QLO4f37RgiFw",
+    data: "fB/wxFo6MQQXmypzBiEcZj8gjm71IiIoDu+JPuxp0FQ478YDcSbd8doSKpr6285P/Nug0NtyhcSR1OA1H4b2kObJwqnzTFjAk9YgjCUhlZr4ctIoKK6kahvswIf8dRDt533ahdrQn+ftQvEFIw=="
   },
 
   // Swiateczne dodatki (snieg na logowaniu, zyczenia). "auto" = od 1 grudnia do 6 stycznia,
