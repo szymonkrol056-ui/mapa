@@ -135,6 +135,18 @@ h1, h2, h3, h4 { font-family: var(--serif); font-weight: 700; letter-spacing: -.
   color: #fff; font-size: 9px; line-height: 1;
 }
 .dot.own { border-color: var(--gold); }
+.dot-star {   /* zmieniona nazwa: prawdopodobnie porzucona rewolucja */
+  position: absolute; top: -7px; right: -7px; pointer-events: none;
+  color: var(--gold); font-size: 15px; line-height: 1;
+  text-shadow: 0 0 2px #fff, 0 0 2px #fff, 0 1px 2px rgba(0,0,0,.45);
+}
+.star-mini { font-style: normal; color: var(--gold); font-size: 15px; line-height: 1; text-shadow: 0 1px 1px rgba(0,0,0,.25); }
+.legend-wide { flex-basis: 100%; }
+.renamed-note {
+  margin: 10px 0 4px; padding: 9px 12px; border-radius: 12px;
+  background: #fbeccb; color: #6b4507; font-size: 14px; line-height: 1.4;
+}
+.renamed-note b { display: block; color: #85570a; }
 .dot.closed { background: var(--closed); width: 14px; height: 14px; margin: 4px; border-width: 2px; }
 .dot.x::before, .dot.x::after,
 .dot-mini.x::before, .dot-mini.x::after {

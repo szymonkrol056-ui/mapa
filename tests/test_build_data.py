@@ -268,6 +268,12 @@ class HelpersTest(unittest.TestCase):
         partial = place("E", "Dziki Bar Mleczny", "Dzika 1, 00-001 Warszawa")
         self.assertEqual(bd.score(partial, ["Dziki Młyn"], "Warszawa")[0], 0)
 
+    def test_renamed_flag(self):
+        ep = {"name": "Bistro Gniecione", "oldName": "Pierogarnia u Marty"}
+        self.assertTrue(bd.name_changed(place("a", "Pierogarnia U Marty", "Nowogard"), ep))
+        self.assertFalse(bd.name_changed(place("b", "Bistro Gniecione Nowogard", "Nowogard"), ep))
+        self.assertFalse(bd.name_changed(place("c", "Restauracja Gniecione", "Nowogard"), ep))
+
     def test_manual_query_needs_matching_name(self):
         ep = {"name": "Je je jeleń", "oldName": "Witnica", "town": "Witnica"}
         q = "Leśna Biesiada, plac Zabłockiego 5, Witnica"

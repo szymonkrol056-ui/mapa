@@ -557,6 +557,11 @@ def score(place, names, town, strict_names=()):
     return best, (None if best else why)
 
 
+def name_changed(place, ep):
+    """Lokal dziala pod inna nazwa niz ta z rewolucji (np. wrocil do starej): pewnie porzucil rewolucje."""
+    return bool(ep.get("name")) and not names_cover(place, [ep["name"]])
+
+
 def names_cover(place, names):
     """Czy wszystkie slowa charakterystyczne ktorejs nazwy sa w nazwie z Google."""
     gw = core_name((place.get("displayName") or {}).get("text", "")).split()
@@ -713,6 +718,8 @@ def main():
                     "googleUrl": p.get("googleMapsUri", ""),
                     "status": STATUS.get(p.get("businessStatus"), "OPEN"),
                 })
+                if rec["status"] in ("OPEN", "TEMP_CLOSED") and name_changed(p, ep):
+                    rec["renamed"] = True
                 if rec["status"] in ("OPEN", "TEMP_CLOSED"):
                     same = prev and prev.get("placeId") == rec["placeId"] and prev.get("infoDate")
                     if p.get("_rich"):

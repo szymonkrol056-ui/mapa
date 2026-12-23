@@ -242,10 +242,10 @@
     return "open";
   }
 
-  function makeIcon(kind) {
+  function makeIcon(kind, star) {
     return L.divIcon({
       className: "",
-      html: '<span class="dot ' + kind + '"></span>',
+      html: '<span class="dot ' + kind + '"></span>' + (star ? '<span class="dot-star" aria-hidden="true">★</span>' : ""),
       iconSize: [22, 22],
       iconAnchor: [11, 11]
     });
@@ -259,7 +259,7 @@
       var kind = markerKind(r);
       if (!kind) return;
       var m = L.marker([r.lat, r.lng], {
-        icon: makeIcon(kind),
+        icon: makeIcon(kind, r.renamed && !isClosed(r)),
         title: r.name + " (" + r.town + ")",
         zIndexOffset: kind.indexOf("visited") === 0 ? 500 : 0,
         keyboard: true
@@ -567,6 +567,9 @@
       '<h3>' + esc(r.name) + '</h3>' +
       (r.oldName && r.oldName !== r.name ? '<div class="muted card-sub">przed rewolucją: ' + esc(r.oldName) + '</div>' : "") +
       '<div class="card-status">' + statusLine + (loading && CFG.googleKey && r.placeId ? ' <span class="muted small">sprawdzam w Google...</span>' : "") + '</div>' +
+      (r.renamed && !isClosed(r) ? '<div class="renamed-note"><b>★ Prawdopodobnie porzucona rewolucja</b>' +
+        'Lokal działa dziś pod inną nazwą' + (r.googleName ? ': „' + esc(r.googleName) + '”' : "") +
+        '. Może wrócili do starego szyldu albo zmienił się właściciel. Wymaga sprawdzenia.</div>' : "") +
       hoursBlock(d) +
       rating +
       '<div class="info-rows">' +
